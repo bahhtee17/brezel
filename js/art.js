@@ -240,8 +240,28 @@ const ART = {
 for (const c of Object.keys(FLAGS)) ART[`flag:${c}`] = () => back() + flag(c);
 
 // anim: true — для крупной картинки показать анимацию (если она есть).
+// На одной и той же схеме выделяем родственников относительно человека с подписью «ich».
+const KIN = {
+  grandmother: [0], grandfather: [1], grandparents: [0, 1], mother: [2], father: [3],
+  parents: [2, 3], brother: [4], sister: [6], siblings: [4, 6], son: [7], daughter: [8],
+  child: [7, 8], family: [0, 1, 2, 3, 4, 5, 6, 7, 8]
+};
+const KIN_PEOPLE = [
+  [27, 12, 'wagner'], [57, 12, 'becker'], [42, 37, 'woman'], [74, 37, 'man'],
+  [19, 64, 'tom'], [58, 64, 'you'], [96, 64, 'lena'], [39, 95, 'marco'], [77, 95, 'aigerim']
+];
+function familyTree(role, cls) {
+  const faces = KIN_PEOPLE.map(([x, y, who], i) =>
+    `<g opacity="${KIN[role].includes(i) || i === 5 ? 1 : .32}">
+      <circle cx="${x}" cy="${y}" r="11" fill="${KIN[role].includes(i) ? GOLD : WHITE}"/>
+      <image href="img/avatars/${who}.webp" x="${x-9}" y="${y-9}" width="18" height="18"/></g>`).join('');
+  return wrap(back(CREAM) + `<path d="M27 12H57 M42 12V37H74 M58 37V51 M19 64V51H96V64 M58 51V64 M58 74V82 M39 95V82H77V95" fill="none" stroke="${INK}" stroke-width="2"/>`
+    + faces + `<text x="58" y="79" text-anchor="middle" font-size="10" fill="${INK}" ${FONT}>ich</text>`, '0 0 116 108', cls);
+}
+
 export function art(key, cls = '', { anim = false } = {}) {
   if (!key) return wrap(back());
+  if (key.startsWith('kin-') && KIN[key.slice(4)]) return familyTree(key.slice(4), cls);
   if (hasImg('words', key)) return `<span class="art art--img ${cls}">${media('words', key, { anim })}</span>`;
   if (key === 'brezel' && hasImg('mascot', 'idle')) return `<span class="art art--img art--mascot ${cls}">${media('mascot', 'idle')}</span>`;
   if (key.startsWith('bubble:')) {
@@ -254,7 +274,7 @@ export function art(key, cls = '', { anim = false } = {}) {
   return wrap(fn ? fn() : back() + `<text x="60" y="72" text-anchor="middle" font-size="30" fill="${BRAND_D}" ${FONT}>?</text>`, '0 0 120 120', cls);
 }
 
-export function hasArt(key) { return !!key && (key.startsWith('bubble:') || !!ART[key] || hasImg('words', key)); }
+export function hasArt(key) { return !!key && (key.startsWith('bubble:') || key.startsWith('kin-') && !!KIN[key.slice(4)] || !!ART[key] || hasImg('words', key)); }
 
 // ---------- Сцены для уроков (320×170) ----------
 const SCENES = {

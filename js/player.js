@@ -7,7 +7,7 @@ import { art, scene as sceneArt, avatar, charName, hasArt } from './art.js';
 import { mountExercise } from './exercises.js';
 import { say, stop, sfx } from './speech.js';
 import { learn, grade, addMistake, mistakeCorrect, mistakeWrong, isLearned } from './srs.js';
-import { addXP, currentStreak } from './store.js';
+import { addXP, currentStreak, setLessonDraft } from './store.js';
 import { word as wordById } from './content.js';
 import { videoCard } from './video.js';
 import { showTeach, showGuess } from './intro.js';
@@ -29,11 +29,12 @@ export function runPlayer(opts) {
   app.innerHTML = '';
   stop();
 
-  const steps = initial.slice();
-  let idx = 0, done = 0;
-  let combo = 0, maxCombo = 0, right = 0, graded = 0, xp = 0;
+  const { checkpoint, draft } = opts;
+  // Случайные задания и повторы сохраняются вместе с порядком. Кнопки итога берём из текущего маршрута.
+  const steps = draft ? [...draft.steps, initial.at(-1)] : initial.slice();
+  let { idx = 0, done = 0, combo = 0, maxCombo = 0, right = 0, graded = 0, xp = 0 } = draft || {};
   const examResults = {}; // часть -> [score]
-  const requeued = new Set();
+  const requeued = new Set(draft?.requeued);
   let ctl = null, canCheck = false, phase = 'answer', hinted = false;
 
   const bar = h('div', { class: 'progress__bar', style: { width: '0%' } });
@@ -57,7 +58,7 @@ export function runPlayer(opts) {
   app.append(root, feedback);
 
   closeBtn.addEventListener('click', () => {
-    if (idx >= steps.length - 1 || confirm(tx('Выйти? Прогресс этого урока не сохранится.'))) { cleanup(); stop(); onExit?.(); }
+    if (checkpoint || idx >= steps.length - 1 || confirm(tx('Выйти? Прогресс этого урока не сохранится.'))) { cleanup(); stop(); onExit?.(); }
   });
 
   const onKey = e => {
@@ -75,6 +76,14 @@ export function runPlayer(opts) {
   function cleanup() { closeParty(); document.removeEventListener('keydown', onKey); if (activeCleanup === cleanup) activeCleanup = null; }
   activeCleanup = cleanup;
   window.addEventListener('hashchange', cleanup, { once: true });
+
+  function savePosition(position) {
+    if (!checkpoint || !position || activeCleanup !== cleanup) return;
+    setLessonDraft(checkpoint.key, {
+      ...checkpoint, updated: Date.now(), idx: position, done: done + position - idx,
+      combo, maxCombo, right, graded, xp, requeued: [...requeued], steps: steps.slice(0, -1)
+    });
+  }
 
   function setProgress() {
     const total = steps.filter(s => s.kind !== 'outro' && s.kind !== 'gate').length;
@@ -98,12 +107,15 @@ export function runPlayer(opts) {
   }
 
   function show() {
+    if (activeCleanup !== cleanup) return;
+    phase = 'answer';
     stop();
     body.innerHTML = '';
     body.scrollTop = 0;
     window.scrollTo(0, 0);
     const s = steps[idx];
     if (!s) return;
+    if (s.kind !== 'outro') savePosition(idx);
     // «Шлагбаум» входного теста: если часть не сдана, остальные вопросы пропускаются.
     if (s.kind === 'gate') {
       if (!s.pass(examResults)) {
@@ -259,13 +271,14 @@ export function runPlayer(opts) {
   }
 
   function finishEx(s, res) {
+    if (phase !== 'answer' || steps[idx] !== s || activeCleanup !== cleanup) return;
     const ex = s.ex;
     phase = 'feedback';
     const ok = !!res.ok;
     const score = typeof res.score === 'number' ? res.score : ok ? 1 : 0;
 
     // Память слов и тетрадь ошибок.
-    (ex.words || []).forEach(id => {
+    (mode === 'placement' ? [] : ex.words || []).forEach(id => {
       if (!isLearned(id)) return;
       grade(id, ok, !!ex.auto);
       if (ok) mistakeCorrect('word', id);
@@ -280,7 +293,8 @@ export function runPlayer(opts) {
 
     if (exam) {
       (examResults[s.part] = examResults[s.part] || []).push(score);
-      done++; idx++; setProgress(); phase = 'answer';
+      done++; idx++; setProgress();
+      mainBtn.disabled = true;
       setTimeout(show, 120);
       return;
     }
@@ -311,6 +325,7 @@ export function runPlayer(opts) {
         steps.splice(outroAt >= 0 ? outroAt : steps.length, 0, { ...s, retry: true, key });
       }
     }
+    savePosition(idx + 1);
     comboEl.textContent = combo >= 3 ? tx`Комбо ×${combo}` : '';
     comboEl.classList.toggle('is-on', combo >= 3);
     if (combo >= 3) { comboEl.classList.remove('is-pop'); void comboEl.offsetWidth; comboEl.classList.add('is-pop'); }
@@ -398,6 +413,7 @@ export function runPlayer(opts) {
       summary = { xp: total, acc, maxCombo };
       // Результат сохраняется сразу, даже если ученик закроет приложение на этом экране.
       const fin = onFinish?.(summary);
+      if (checkpoint) setLessonDraft(checkpoint.key, null);
       const title = typeof s.title === 'function' ? s.title(summary) : s.title;
       const hero = h('div', { html: mascotSVG('happy') });
       const flame = total && streakNow > streakWas ? h('div', { class: 'streak-card' },

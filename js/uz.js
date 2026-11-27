@@ -1,6 +1,20 @@
 // Узбекский перевод интерфейса. Ключ — русская строка из кода (для шаблонов — с {} на месте значений).
 // В переводе {} подставляются по порядку, {0}, {1} — по номеру. Проверка полноты: node scripts/i18n-extract.cjs --check
 export default {
+  "Яя": "Aa",
+  "Простите, что?": "Kechirasiz, nima dedingiz?",
+  "Скачать для офлайна · {} МБ": "Oflayn foydalanish uchun yuklash · {} MB",
+  "Доступно офлайн": "Oflayn foydalanish mumkin",
+  "Видео — онлайн": "Video internet orqali",
+  "Скачивание…": "Yuklanmoqda…",
+  "Загрузка прервалась. Нажмите, чтобы продолжить.": "Yuklash uzildi. Davom ettirish uchun bosing.",
+  "Отмечены правила, на которые вы ответили верно.": "To‘g‘ri javob bergan qoidalaringiz belgilandi.",
+  "Потренироваться · {} · {}": "Mashq qilish · {} · {}",
+  "Слово {} из {}": "{}-so‘z, jami {} ta",
+  "Шаг {} из {}": "{}-qadam, jami {} ta",
+  "Итог урока": "Dars natijasi",
+  "Продолжить урок": "Darsni davom ettirish",
+  "План курса · ещё {} тем": "Kurs rejasi · yana {} ta mavzu",
   "Лена": "Lena",
   "Том": "Tom",
   "Фрау Вагнер": "Frau Vagner",

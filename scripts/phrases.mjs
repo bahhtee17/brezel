@@ -4,7 +4,7 @@ import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 
 /** Возвращает Map: немецкий текст -> кто говорит (ключ голоса). */
-export async function collectPhrases(root) {
+export async function collectPhrases(root, section) {
   const read = async p => JSON.parse(await readFile(path.join(root, p), 'utf8'));
   const course = await read('content/course.json');
   const items = new Map();
@@ -35,7 +35,7 @@ export async function collectPhrases(root) {
 
   for (const level of course.levels) {
     for (const t of level.topics) {
-      if (!t.ready || !t.file) continue;
+      if (!t.ready || !t.file || (section && section !== t.id)) continue;
       const topic = await read(`content/${t.file}`);
       for (const w of topic.words) {
         add(w.art ? `${w.art} ${w.de}` : w.de);
@@ -56,6 +56,7 @@ export async function collectPhrases(root) {
   }
 
   // Раздел «Чтение»: каждое слово-пример звучит отдельно (голос диктора слов).
+  if (section && section !== 'reading') return items;
   try {
     const reading = await read('content/reading.json');
     for (const c of reading.chapters) for (const r of c.rules) for (const w of r.words) add(w.de);

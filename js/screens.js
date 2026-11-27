@@ -1,6 +1,7 @@
 // Экраны приложения: карта курса, слова, повторение, ошибки, профиль, история, тест, запуск урока.
-import { tx, localize } from './i18n.js';
+import { tx, localize, lang } from './i18n.js';
 import { langPicker } from './placement.js';
+import { offlineButton } from './offline.js';
 import { syncCard } from './syncui.js';
 import { h, esc, icon, toast, popover, soundBtn, deWord, deText, shuffle, go } from './ui.js';
 import { mascotSVG, setMood } from './mascot.js';
@@ -49,6 +50,19 @@ export function mount(screenEl, active) {
 export async function homeScreen() {
   const topics = allTopics();
   const scr = h('div', { class: 'screen' }, topbar(tx('Брецель')));
+  const drafts = Object.values(get().lessonDrafts).filter(d => d.lang === lang()).sort((a, b) => b.updated - a.updated);
+  let resume = null;
+  for (const draft of drafts) {
+    const topic = await loadTopic(draft.topic);
+    const lesson = topic?.lessons.find(l => l.id === draft.lesson);
+    if (!lesson || !validDraft(draft, lesson)) continue;
+    const step = draft.steps[draft.idx];
+    const detail = step?.kind === 'guess' ? tx`Слово ${step.i + 1} из ${step.n}` : step ? tx`Шаг ${draft.idx + 1} из ${draft.steps.length}` : tx('Итог урока');
+    resume = h('div', { class: 'card resume-card' }, h('div', {}, h('strong', { text: lesson.title }), h('div', { class: 'small muted', text: detail })),
+      h('button', { class: 'btn btn--ok btn--small', type: 'button', onclick: () => go(`#/lesson/${topic.id}/${lesson.index}`) }, tx('Продолжить урок')));
+    scr.append(resume);
+    break;
+  }
   const due = dueIds().length;
   if (due) {
     scr.append(h('div', { class: 'card', style: { display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '16px' } },
@@ -71,7 +85,7 @@ export async function homeScreen() {
   }
   let lastLevel = null;
   let mascotPlaced = false;
-  for (const t of topics) {
+  for (const t of topics.filter(t => t.ready)) {
     if (t.level !== lastLevel) {
       lastLevel = t.level;
       scr.append(h('div', { class: 'level-title', text: t.level === 'a1' ? 'A1 · Start Deutsch 1' : 'A2 · Goethe-Zertifikat A2' }));
@@ -79,17 +93,13 @@ export async function homeScreen() {
         scr.append(h('div', { class: 'lvl-legend' }, [1, 2, 3, 4].map(k => h('span', { html: `${levelBadge(k)}${LEVELS[k]}` }))));
       }
     }
-    if (!t.ready) {
-      scr.append(h('div', { class: 'unit unit--locked' },
-        h('div', {}, h('div', { class: 'unit__n', text: tx`Тема ${t.n}` }), h('div', { class: 'unit__t', text: t.title }), h('div', { class: 'unit__s', text: t.subtitle || tx('Скоро') })),
-        h('div', { class: 'unit__btn', html: icon('lock').replace('<svg', '<svg style="width:28px;height:28px;opacity:.9"') })));
-      continue;
-    }
     const topic = await loadTopic(t.id);
     const doneCount = topic.lessons.filter(l => isLessonDone(l.id)).length;
     scr.append(h('div', { class: 'unit' },
       h('div', {}, h('div', { class: 'unit__n', text: tx`Тема ${t.n} · ${doneCount}/${topic.lessons.length} уроков` }), h('div', { class: 'unit__t', text: t.title }), h('div', { class: 'unit__s', text: t.subtitle })),
       h('button', { class: 'btn btn--ghost btn--small unit__btn', type: 'button', onclick: () => go(`#/words?topic=${t.id}`), html: `${icon('words').replace('<svg', '<svg style="width:20px;height:20px"')}` , 'aria-label': tx('Слова темы') })));
+    const offline = offlineButton(t.id);
+    if (offline) scr.append(offline);
     const path = h('div', { class: 'path' });
     const nodes = [
       ...topic.lessons.map((l, i) => ({ type: 'lesson', id: l.id, label: l.title, done: isLessonDone(l.id), href: `#/lesson/${t.id}/${i}`, icon: l.grammar ? 'grammar' : 'star' })),
@@ -122,13 +132,28 @@ export async function homeScreen() {
     });
     scr.append(path);
   }
+  const future = topics.filter(t => !t.ready);
+  if (future.length) scr.append(h('details', { class: 'card course-plan' },
+    h('summary', { text: tx`План курса · ещё ${future.length} тем` }),
+    h('ol', {}, future.map(t => h('li', { value: t.n }, h('strong', { text: t.title }), h('span', { class: 'small muted', text: ` · ${t.level.toUpperCase()} · ${t.subtitle}` }))))));
   mount(scr, 'home');
   setTimeout(() => setMood(scr.querySelector('.node-mascot'), 'wave', 'idle', 2400), 300);
   playMove(scr.querySelector('.node-mascot'), 'wave', { then: 'idle' });
-  scr.querySelector('.node--current')?.scrollIntoView({ block: 'center' });
+  if (!resume) scr.querySelector('.node--current')?.scrollIntoView({ block: 'center' });
 }
 
 // ---------- Урок ----------
+function lessonRevision(lesson) {
+  let hash = 0;
+  for (const ch of JSON.stringify(lesson)) hash = (Math.imul(hash, 31) + ch.charCodeAt(0)) | 0;
+  return hash;
+}
+
+function validDraft(draft, lesson) {
+  return draft?.revision === lessonRevision(lesson) && Array.isArray(draft.steps)
+    && Number.isInteger(draft.idx) && draft.idx > 0 && draft.idx <= draft.steps.length;
+}
+
 export async function lessonScreen(topicId, index) {
   const topic = await loadTopic(topicId);
   if (!topic) return go('#/');
@@ -156,8 +181,12 @@ export async function lessonScreen(topicId, index) {
   const outro = steps[steps.length - 1];
   if (nextIdx >= topic.lessons.length) outro.nextLabel = tx('К истории темы');
   outro.extra = (sum, fin) => practiceNote(fin, sum.acc, () => lessonScreen(topicId, index));
+  const key = `${lang()}:${lesson.id}`;
+  const draft = get().lessonDrafts[key];
   runPlayer({
     steps, mode: 'lesson', lessonId: lesson.id,
+    checkpoint: { key, lang: lang(), topic: topicId, lesson: lesson.id, revision: lessonRevision(lesson) },
+    draft: validDraft(draft, lesson) ? draft : null,
     onExit: () => go('#/'),
     onFinish: sum => {
       completeLesson(lesson.id, { xp: sum?.xp || 0, acc: sum?.acc || 0 });

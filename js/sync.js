@@ -9,6 +9,8 @@ import { get, adopt, onChange } from './store.js';
 
 const K_LINK = 'brezel.sync';       // { id, code }
 const K_BASE = 'brezel.sync.base';  // прогресс на момент прошлой синхронизации
+const K_PENDING = 'brezel.sync.pending';
+const K_DEVICE = 'brezel.sync.device';
 const MIN_CODE = 8;
 
 const ls = {
@@ -120,16 +122,20 @@ async function hash(code) {
 const docUrl = id => `${baseUrl()}/brezel/${id}.json`;
 
 async function pull(id) {
-  const r = await fetch(docUrl(id), { cache: 'no-store' });
+  const r = await fetch(docUrl(id), { cache: 'no-store', headers: { 'X-Firebase-ETag': 'true' } });
   if (!r.ok) throw new Error('sync pull ' + r.status);
   const doc = await r.json();
-  return doc?.data ? JSON.parse(doc.data) : null;
+  const etag = r.headers.get('ETag');
+  if (!etag) throw new Error('sync: missing ETag');
+  return { progress: doc?.data ? JSON.parse(doc.data) : null, receipts: doc?.receipts || {}, etag };
 }
 
-async function push(id, snap, keepalive = false) {
+async function push(id, snap, etag, receipts) {
   // Прогресс лежит одной строкой: в ключах уроков есть символы, которые база не принимает.
-  const r = await fetch(docUrl(id), { method: 'PUT', keepalive, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ t: Date.now(), data: JSON.stringify(snap) }) });
+  const r = await fetch(docUrl(id), { method: 'PUT', headers: { 'Content-Type': 'application/json', 'If-Match': etag }, body: JSON.stringify({ t: Date.now(), data: JSON.stringify(snap), receipts }) });
+  if (r.status === 412) return false;
   if (!r.ok) throw new Error('sync push ' + r.status);
+  return true;
 }
 
 let busy = null, dirty = false, applying = false, timer = 0;
@@ -140,23 +146,47 @@ export function syncNow() {
   if (busy) { dirty = true; return busy; }
   busy = (async () => {
     let changed = false;
+    let conflicts = 0;
     try {
+      const device = ls.get(K_DEVICE) || newCode();
+      ls.set(K_DEVICE, device);
       setStatus('busy');
       do {
         dirty = false;
         const { id } = ls.get(K_LINK);
-        const theirs = await pull(id);
-        const mine = snapshot(get());
-        const merged = theirs ? merge(ls.get(K_BASE), mine, theirs) : mine;
-        if (!theirs || !eq(merged, theirs)) await push(id, merged);
-        // Пока шёл обмен, ученик мог ответить ещё на вопрос — тогда повторим круг.
-        if (!eq(mine, snapshot(get()))) { dirty = true; continue; }
-        if (!eq(merged, mine)) {
+        const { progress: theirs, receipts, etag } = await pull(id);
+        if (ls.get(K_LINK)?.id !== id) break;
+        // Запрос мог дойти до сервера перед обрывом связи. Квитанция сохраняется и при чужих записях.
+        const pending = ls.get(K_PENDING);
+        const confirmed = pending?.id === id && receipts[device] === pending.token;
+        const retry = pending?.id === id && (confirmed || pending.etag === etag);
+        const mine = retry ? pending.mine : snapshot(get());
+        const merged = retry ? pending.merged : theirs ? merge(ls.get(K_BASE), mine, theirs) : mine;
+        if (confirmed) {
+          // Дочитаем изменения других устройств после восстановления основы.
+          dirty = true;
+        } else if (!theirs || !eq(merged, theirs)) {
+          const token = retry ? pending.token : newCode();
+          ls.set(K_PENDING, { id, etag, token, mine, merged });
+          if (!await push(id, merged, etag, { ...receipts, [device]: token })) {
+            if (++conflicts >= 8) throw new Error('sync: repeated write conflict');
+            dirty = true;
+            continue;
+          }
+        }
+        if (ls.get(K_LINK)?.id !== id) break;
+        conflicts = 0;
+        const current = snapshot(get());
+        const edited = !eq(mine, current);
+        const local = edited ? merge(mine, current, merged) : merged;
+        if (edited) dirty = true;
+        if (!eq(local, current)) {
           applying = true;
-          try { adopt(withTotals(merged)); } finally { applying = false; }
+          try { adopt(withTotals(local)); } finally { applying = false; }
           changed = true;
         }
         ls.set(K_BASE, merged);
+        ls.del(K_PENDING);
       } while (dirty);
       setStatus('ok');
     } catch (err) {
@@ -183,12 +213,14 @@ export async function linkSync(code) {
   await pull(id); // проверяем связь до того, как запомнить код
   ls.set(K_LINK, { id, code });
   ls.del(K_BASE);
+  ls.del(K_PENDING);
   return syncNow();
 }
 
 export function unlinkSync() {
   ls.del(K_LINK);
   ls.del(K_BASE);
+  ls.del(K_PENDING);
   setStatus('idle');
 }
 

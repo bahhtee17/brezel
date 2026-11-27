@@ -15,8 +15,8 @@ import { loadReading, readingRules, readExercise } from './readkit.js';
 import { grantLevel } from './mastery.js';
 import { syncCard } from './syncui.js';
 
-const QUICK = new Set(['pick', 'listen', 'gap', 'reply', 'tiles', 'tf']);
-const CHUNK = 3, PER = 4, NEED = 3, READ_NEED = 5;
+const QUICK = new Set(['pick', 'listen', 'listenDialog', 'gap', 'reply', 'tiles', 'tf']);
+const CHUNK = 3, PER = 4, NEED = 3;
 const sum = arr => (arr || []).reduce((a, b) => a + b, 0);
 
 // Нужен ли первый экран: выбор ещё не сделан и прогресса нет.
@@ -93,7 +93,7 @@ export async function placementTest() {
     const qs = [];
     const kinds = shuffle(['pickRu', 'listenText', 'pickDe']);
     chunk.forEach((x, k) => {
-      const w = pick((x.lesson.newWords || []).map(word).filter(Boolean));
+      const w = pick([...(x.lesson.newWords || []), ...(x.lesson.reviewWords || [])].map(word).filter(Boolean));
       if (w) qs.push(genForWord(w, kinds[k % kinds.length]));
     });
     const authored = shuffle(chunk.flatMap(x => (x.lesson.exercises || []).filter(e => QUICK.has(e.type))));
@@ -110,17 +110,18 @@ export async function placementTest() {
   ];
   chunkQs.forEach((qs, c) => {
     qs.forEach((ex, i) => steps.push({ kind: 'ex', ex, part: `c${c}`, key: `place:c${c}:${i}` }));
-    steps.push({ kind: 'gate', pass: res => sum(res[`c${c}`]) >= Math.min(NEED, qs.length) });
+    steps.push({ kind: 'gate', pass: res => qs.length > 0 && sum(res[`c${c}`]) >= Math.min(NEED, qs.length) });
   });
-  steps.push({ kind: 'outro', render: (body, { examResults }) => applyResult(body, examResults, { rules, chunks, chunkQs, lessons, readN: readQs.length }) });
+  steps.push({ kind: 'outro', render: (body, { examResults }) => applyResult(body, examResults, { readQs, rules, chunks, chunkQs, lessons }) });
 
   runPlayer({ steps, mode: 'placement', exam: true, allowSkip: true, onExit: () => go(get().onboarding ? '#/' : '#/welcome') });
 }
 
-function applyResult(body, res, { rules, chunks, chunkQs, lessons, readN }) {
+function applyResult(body, res, { readQs, rules, chunks, chunkQs, lessons }) {
+  const readN = readQs.length;
   const readRight = sum(res.read);
   let passed = 0;
-  while (passed < chunks.length && sum(res[`c${passed}`]) >= Math.min(NEED, chunkQs[passed].length)) passed++;
+  while (passed < chunks.length && chunkQs[passed].length && sum(res[`c${passed}`]) >= Math.min(NEED, chunkQs[passed].length)) passed++;
   const placed = chunks.slice(0, passed).flat();
   let words = 0;
   placed.forEach(({ lesson }) => {
@@ -128,10 +129,20 @@ function applyResult(body, res, { rules, chunks, chunkQs, lessons, readN }) {
     grantLevel(`lesson:${lesson.id}`, 2);
     (lesson.newWords || []).forEach(id => { if (word(id)) { learn(id); words++; } });
   });
-  const readingOk = readRight >= READ_NEED;
-  if (readingOk) rules.forEach(r => { completeReading(r.id, 80); grantLevel(`read:${r.id}`, 2); });
+  const readingOk = readRight === readN;
+  const readChapters = {};
+  const weak = [];
+  readQs.forEach((ex, i) => {
+    const rule = rules.find(r => r.id === ex.rule.id);
+    const ok = res.read?.[i] === 1;
+    readChapters[rule.chapter.id] = { rule: rule.id, ok };
+    if (ok) {
+      completeReading(rule.id, 80);
+      grantLevel(`read:${rule.id}`, 2);
+    } else weak.push(rule);
+  });
   const st = get();
-  st.onboarding = { ...(st.onboarding || {}), mode: 'test', date: today(), lessons: placed.length, reading: readingOk, readScore: readRight };
+  st.onboarding = { ...(st.onboarding || {}), mode: 'test', date: today(), lessons: placed.length, reading: readingOk, readScore: readRight, readChapters };
   save();
 
   const next = lessons[placed.length];
@@ -143,7 +154,8 @@ function applyResult(body, res, { rules, chunks, chunkQs, lessons, readN }) {
     h('div', { html: mascotSVG('happy') }),
     h('h1', { style: { fontSize: '28px' }, text: title }),
     h('div', { class: 'card stack' },
-      row(readingOk, tx`Чтение: ${readRight} из ${readN}`, readingOk ? tx('Правила чтения отмечены «Знаком». Раздел «Чтение» можно пройти для закрепления.') : tx('Начните с раздела «Чтение»: 24 коротких правила.')),
+      row(readingOk, tx`Чтение: ${readRight} из ${readN}`, tx('Отмечены правила, на которые вы ответили верно.')),
+      ...weak.map(r => h('button', { class: 'btn btn--ghost btn--small', type: 'button', onclick: () => go(`#/read/${r.id}?practice=1`) }, tx`Потренироваться · ${r.chapter.title} · ${r.big}`)),
       row(placed.length > 0, tx`Уроки: ${placed.length} из ${lessons.length} уже знакомы`,
         placed.length ? tx`Они отмечены «Знаком». ${words} слов добавлено в повторение — курс будет иногда их спрашивать.` : tx('Курс начнётся с первого урока.')),
       next ? row(false, tx`Начните с урока ${next.index + 1}: ${next.lesson.title}`, tx`Тема ${next.topic.meta.n} · ${next.topic.meta.title}`) : null)));

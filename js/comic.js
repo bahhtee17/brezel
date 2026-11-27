@@ -9,7 +9,7 @@ import { avatar, charName, scene as sceneArt } from './art.js';
 import { hasImg, media } from './img.js';
 import { say, stop } from './speech.js';
 
-const OOPS = { de: 'Wie bitte?', ru: 'Простите, что?' };
+const OOPS = { de: 'Wie bitte?', ru: tx('Простите, что?') };
 
 // Герой в кадре: вырезанная фигура нужной эмоции, иначе обычная, иначе круглый портрет.
 export function comicFig(who, mood = 'talk') {

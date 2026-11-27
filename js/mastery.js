@@ -170,7 +170,7 @@ export async function runMasteryCheck(onExit) {
 
 // ---------- Вопросы для проверки ----------
 // Задания, которые быстро проверяются и не требуют микрофона.
-const QUICK = new Set(['pick', 'listen', 'gap', 'reply', 'tiles', 'tf']);
+const QUICK = new Set(['pick', 'listen', 'listenDialog', 'gap', 'reply', 'tiles', 'tf']);
 
 export async function questionsFor(key, n = 3) {
   const [kind, id] = key.split(':');
@@ -181,7 +181,7 @@ export async function questionsFor(key, n = 3) {
   }
   const f = await findLesson(id);
   if (!f) return [];
-  const ws = shuffle((f.lesson.newWords || []).map(word).filter(Boolean));
+  const ws = shuffle([...(f.lesson.newWords || []), ...(f.lesson.reviewWords || [])].map(word).filter(Boolean));
   const authored = shuffle((f.lesson.exercises || []).filter(e => QUICK.has(e.type)));
   const out = [];
   if (authored[0]) out.push(authored[0]);

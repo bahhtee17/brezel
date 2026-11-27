@@ -7,6 +7,7 @@ import { say } from './speech.js';
 import { completeReading, isReadingDone } from './store.js';
 import { runPlayer } from './player.js';
 import { videoCard } from './video.js';
+import { offlineButton } from './offline.js';
 import { topbar, mount } from './screens.js';
 import { levelOf, levelBadge, LEVELS, LEVEL_HINT, PASS, practiceNote, recordPractice } from './mastery.js';
 import { loadReading, readingRules, readingRule, readPicHtml, readWordHtml, readSegsHtml, readExercise } from './readkit.js';
@@ -35,6 +36,8 @@ export async function readingScreen() {
     doneN ? tx`Дальше: ${next.big}` : tx('Начать с первого правила')));
   if (doneN >= 2) actions.append(h('button', { class: 'btn btn--ghost', type: 'button', onclick: () => mixedTraining(rules.filter(r => isReadingDone(r.id))) }, tx('Тренировка: прочитай слово')));
   scr.append(actions);
+  const offline = offlineButton('reading');
+  if (offline) scr.append(offline);
 
   data.chapters.forEach((c, ci) => {
     const chRules = rules.filter(r => r.chapter.id === c.id);
@@ -59,11 +62,12 @@ export async function readingScreen() {
 }
 
 // ---------- Одно правило ----------
-export async function ruleScreen(id) {
+export async function ruleScreen(id, practice = false) {
   await loadReading();
   const rules = readingRules();
   const rule = readingRule(id);
   if (!rule) return go('#/read');
+  if (practice) return quiz(rule);
   const i = rules.indexOf(rule);
   const prev = rules[i - 1], next = rules[i + 1];
   const app = document.getElementById('app');

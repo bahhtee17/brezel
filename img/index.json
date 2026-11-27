@@ -45,9 +45,11 @@
   "flame",
   "grad",
   "hero",
+    "idle",
   "think",
   "thumbs",
-  "trophy"
+    "trophy",
+    "wave"
  ],
  "scenes": [
   "album",

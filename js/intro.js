@@ -3,7 +3,7 @@
 // «Угадай заранее» (guess) — для уроков со словами: слово звучит, ученик угадывает картинку,
 // потом открывается карточка. Угадывание до объяснения помогает лучше запомнить, ошибка не наказывается.
 import { tx } from './i18n.js';
-import { h, esc, deWord, soundBtn } from './ui.js';
+import { h, esc, deWord, soundBtn, icon } from './ui.js';
 import { mascotSVG } from './mascot.js';
 import { art } from './art.js';
 import { say, sfx } from './speech.js';
@@ -41,8 +41,7 @@ export function showTeach(s, { body, setMain, mainBtn, next, learn }) {
         h('span', { class: 'teach-row__de', html: rowDe(r) }),
         h('span', { class: 'teach-row__ru', text: r.ru }),
         r.ex ? h('span', { class: 'teach-row__ex', text: r.ex.de }) : null),
-      h('span', { class: 'teach-row__play', html: '' }));
-    el.querySelector('.teach-row__play').append(soundBtn(() => {}, { mini: true }));
+      h('span', { class: 'teach-row__play sound-btn sound-btn--mini', 'aria-hidden': 'true', html: icon('speaker') }));
     el.addEventListener('click', () => say(r.say || r.de));
     els.forEach(x => x.classList.remove('is-new'));
     els.push(el);

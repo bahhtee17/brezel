@@ -32,7 +32,7 @@ async function route() {
     if (!parts.length) return await homeScreen();
     if (name === 'lesson') return await lessonScreen(a, Number(b) || 0);
     if (name === 'words') return await wordsScreen(params);
-    if (name === 'read') return a ? await ruleScreen(a) : await readingScreen();
+    if (name === 'read') return a ? await ruleScreen(a, params.get('practice') === '1') : await readingScreen();
     if (name === 'review') return reviewScreen();
     if (name === 'mistakes') return mistakesScreen();
     if (name === 'profile') return profileScreen();
@@ -83,5 +83,5 @@ async function boot() {
 boot().finally(hideSplash);
 
 if ('serviceWorker' in navigator && location.protocol !== 'file:') {
-  window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => { /* офлайн-режим недоступен */ }));
+  window.addEventListener('load', () => navigator.serviceWorker.register('sw.js', { type: 'module' }).catch(() => { /* офлайн-режим недоступен */ }));
 }

@@ -541,10 +541,29 @@ function mountInfo(ex, host, api) {
 }
 
 // ---------- Анкета (Schreiben, Teil 1) ----------
+export function formFieldCorrect(field, value) {
+  // Старые упражнения уже могут лежать в тетради ошибок без поля format.
+  const format = field.format || ({
+    Telefonnummer: 'phone', Alter: 'exact', 'PLZ, Wohnort': 'exact', 'Straße, Hausnummer': 'exact'
+  })[field.label];
+  if (format === 'phone') {
+    const compact = s => s.trim().replace(/[\s()-]/g, '');
+    return field.accept.some(a => compact(value) === compact(a));
+  }
+  if (format === 'exact') {
+    const canonical = s => s.trim().toLowerCase().replace(/ß/g, 'ss').replace(/ä/g, 'ae')
+      .replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/[\s,]+/g, ' ');
+    return field.accept.some(a => canonical(value) === canonical(a));
+  }
+  if (field.contains) return field.contains.every(c => norm(value).split(' ').includes(norm(c)));
+  return matchText(value, field.accept).ok;
+}
+
 function mountForm(ex, host, api) {
   host.append(kicker(ex.kicker || tx('Заполните анкету')));
   if (ex.task) host.append(h('div', { class: 'task-sub', text: ex.task }));
   host.append(h('div', { class: 'note-paper', html: ex.intro }));
+  if (ex.audio) host.append(h('div', { class: 'listen-box' }, soundBtn(() => sayLines(ex.audio), { big: true })));
   const paper = h('div', { class: 'form-paper' });
   if (ex.formTitle) paper.append(h('div', { class: 'de', style: { marginBottom: '10px' }, text: ex.formTitle }));
   const grid = h('div', { class: 'form-grid' });
@@ -565,12 +584,10 @@ function mountForm(ex, host, api) {
       const wrong = [];
       ex.fields.forEach((f, i) => {
         if (f.given) return;
-        const r = f.contains
-          ? { ok: f.contains.every(c => norm(inputs[i].value).includes(norm(c))) }
-          : matchText(inputs[i].value, f.accept);
-        inputs[i].classList.add(r.ok ? 'is-right' : 'is-wrong');
+        const ok = formFieldCorrect(f, inputs[i].value);
+        inputs[i].classList.add(ok ? 'is-right' : 'is-wrong');
         inputs[i].setAttribute('disabled', '');
-        if (r.ok) right++; else wrong.push(`${f.label}: ${f.accept[0]}`);
+        if (ok) right++; else wrong.push(`${f.label}: ${f.accept[0]}`);
       });
       return { ok: right === total, score: total ? right / total : 1, correct: wrong.join(' · '), note: right === total ? tx('Все поля верны!') : tx`Верно ${right} из ${total}.` };
     }

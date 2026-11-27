@@ -193,7 +193,11 @@ p { margin: 0; }
   background: var(--brand); box-shadow: 0 5px 0 var(--brand-dark);
   display: flex; align-items: center; gap: 12px;
 }
-.unit--locked { background: #E3D3B8; box-shadow: 0 5px 0 #CDB998; color: #fff; }
+.resume-card, .offline-pack { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 16px; }
+.resume-card { justify-content: space-between; }
+.offline-pack[hidden] { display: none; }
+.course-plan summary { cursor: pointer; font-weight: 800; }
+.course-plan li { margin-block: .55em; }
 .unit__n { font-size: 13px; font-weight: 800; opacity: .9; text-transform: uppercase; letter-spacing: .5px; }
 .unit__t { font-size: 21px; font-weight: 900; }
 .unit__s { font-size: 14px; opacity: .95; font-weight: 700; }

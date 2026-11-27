@@ -1,0 +1,1223 @@
+{
+  "id": "a1-03",
+  "title": "Семья",
+  "words": [
+    {"id":"familie","de":"Familie","art":"die","plural":"Familien","ru":"семья","img":"kin-family","kind":"noun","ex":{"de":"Das ist meine Familie.","ru":"Это моя семья."}},
+    {"id":"mutter","de":"Mutter","art":"die","plural":"Mütter","ru":"мать","img":"kin-mother","kind":"noun","ex":{"de":"Meine Mutter heißt Anna.","ru":"Мою маму зовут Анна."}},
+    {"id":"vater","de":"Vater","art":"der","plural":"Väter","ru":"отец","img":"kin-father","kind":"noun","ex":{"de":"Mein Vater heißt Paul.","ru":"Моего папу зовут Пауль."}},
+    {"id":"eltern","de":"Eltern","art":"die","ru":"родители","img":"kin-parents","kind":"noun","ex":{"de":"Meine Eltern wohnen in Berlin.","ru":"Мои родители живут в Берлине."}},
+    {"id":"bruder","de":"Bruder","art":"der","plural":"Brüder","ru":"брат","img":"kin-brother","kind":"noun","ex":{"de":"Mein Bruder heißt Tom.","ru":"Моего брата зовут Том."}},
+    {"id":"schwester","de":"Schwester","art":"die","plural":"Schwestern","ru":"сестра","img":"kin-sister","kind":"noun","ex":{"de":"Meine Schwester heißt Lena.","ru":"Мою сестру зовут Лена."}},
+    {"id":"geschwister","de":"Geschwister","art":"die","ru":"братья и сёстры","img":"kin-siblings","kind":"noun","ex":{"de":"Hast du Geschwister?","ru":"У тебя есть братья или сёстры?"}},
+    {"id":"oma","de":"Oma","art":"die","plural":"Omas","ru":"бабушка","img":"kin-grandmother","kind":"noun","ex":{"de":"Meine Oma heißt Eva.","ru":"Мою бабушку зовут Ева."}},
+    {"id":"opa","de":"Opa","art":"der","plural":"Opas","ru":"дедушка","img":"kin-grandfather","kind":"noun","ex":{"de":"Mein Opa heißt Max.","ru":"Моего дедушку зовут Макс."}},
+    {"id":"grosseltern","de":"Großeltern","art":"die","ru":"бабушка и дедушка","img":"kin-grandparents","kind":"noun","ex":{"de":"Meine Großeltern wohnen in Bonn.","ru":"Мои бабушка и дедушка живут в Бонне."}},
+    {"id":"sohn","de":"Sohn","art":"der","plural":"Söhne","ru":"сын","img":"kin-son","kind":"noun","ex":{"de":"Unser Sohn ist zehn Jahre alt.","ru":"Нашему сыну десять лет."}},
+    {"id":"tochter","de":"Tochter","art":"die","plural":"Töchter","ru":"дочь","img":"kin-daughter","kind":"noun","ex":{"de":"Unsere Tochter heißt Mia.","ru":"Нашу дочь зовут Миа."}},
+    {"id":"kind_familie","de":"Kind","art":"das","plural":"Kinder","ru":"ребёнок","img":"kin-child","kind":"noun","ex":{"de":"Das Kind ist drei Jahre alt.","ru":"Ребёнку три года."}},
+    {"id":"mein_familie","de":"mein / meine","ru":"мой / моя","kind":"phrase","ex":{"de":"Das ist mein Bruder.","ru":"Это мой брат."}},
+    {"id":"dein_familie","de":"dein / deine","ru":"твой / твоя","kind":"phrase","ex":{"de":"Ist das deine Schwester?","ru":"Это твоя сестра?"}},
+    {"id":"sein_familie","de":"sein / seine","ru":"его (чей?)","kind":"phrase","ex":{"de":"Tom und seine Mutter wohnen hier.","ru":"Том и его мама живут здесь."}},
+    {"id":"ihr_familie","de":"ihr / ihre","ru":"её (чей?)","kind":"phrase","ex":{"de":"Lena und ihr Bruder wohnen hier.","ru":"Лена и её брат живут здесь."}},
+    {"id":"einen_bruder","de":"einen Bruder haben","ru":"иметь брата","kind":"phrase","ex":{"de":"Ich habe einen Bruder.","ru":"У меня есть брат."}},
+    {"id":"eine_schwester","de":"eine Schwester haben","ru":"иметь сестру","kind":"phrase","ex":{"de":"Ich habe eine Schwester.","ru":"У меня есть сестра."}},
+    {"id":"einzelkind","de":"Einzelkind","art":"das","plural":"Einzelkinder","ru":"единственный ребёнок в семье","kind":"noun","ex":{"de":"Ich bin Einzelkind.","ru":"Я единственный ребёнок в семье."}},
+    {"id":"keine_kinder","de":"keine Kinder","ru":"нет детей","kind":"phrase","ex":{"de":"Wir haben keine Kinder.","ru":"У нас нет детей."}},
+    {"id":"ledig","de":"ledig","ru":"не в браке","kind":"phrase","ex":{"de":"Ich bin ledig.","ru":"Я не в браке."}},
+    {"id":"verheiratet","de":"verheiratet","ru":"в браке","kind":"phrase","ex":{"de":"Wir sind verheiratet.","ru":"Мы женаты."}},
+    {"id":"geschieden","de":"geschieden","ru":"в разводе","kind":"phrase","ex":{"de":"Paul ist geschieden.","ru":"Пауль в разводе."}},
+    {"id":"zusammen","de":"zusammen","ru":"вместе","kind":"phrase","ex":{"de":"Wir wohnen zusammen.","ru":"Мы живём вместе."}},
+    {"id":"besuchen","de":"besuchen","ru":"навещать","kind":"phrase","ex":{"de":"Wir besuchen Oma.","ru":"Мы навещаем бабушку."}},
+    {"id":"einladung","de":"Einladung","art":"die","plural":"Einladungen","ru":"приглашение","img":"envelope","kind":"noun","ex":{"de":"Danke für die Einladung!","ru":"Спасибо за приглашение!"}},
+    {"id":"sonntag","de":"Sonntag","art":"der","plural":"Sonntage","ru":"воскресенье","img":"calendar","kind":"noun","ex":{"de":"Am Sonntag kommen meine Eltern.","ru":"В воскресенье приедут мои родители."}}
+  ],
+  "lessons": [
+    {
+      "id": "a1-03-01",
+      "title": "Meine Familie",
+      "goal": "Представьте родителей по фотографии.",
+      "newWords": [
+        "familie",
+        "mutter",
+        "vater",
+        "eltern"
+      ],
+      "teach": {
+        "title": "Meine Familie",
+        "text": "Перед существительным запоминайте артикль. Eltern уже обозначает нескольких людей.",
+        "rows": [
+          {
+            "de": "die Familie",
+            "ru": "семья",
+            "word": "familie",
+            "img": "kin-family",
+            "ex": {
+              "de": "Das ist meine Familie.",
+              "ru": "Это моя семья."
+            }
+          },
+          {
+            "de": "die Mutter",
+            "ru": "мать",
+            "word": "mutter",
+            "img": "kin-mother",
+            "ex": {
+              "de": "Meine Mutter heißt Anna.",
+              "ru": "Мою маму зовут Анна."
+            }
+          },
+          {
+            "de": "der Vater",
+            "ru": "отец",
+            "word": "vater",
+            "img": "kin-father",
+            "ex": {
+              "de": "Mein Vater heißt Paul.",
+              "ru": "Моего папу зовут Пауль."
+            }
+          },
+          {
+            "de": "die Eltern",
+            "ru": "родители",
+            "word": "eltern",
+            "img": "kin-parents",
+            "ex": {
+              "de": "Meine Eltern wohnen in Berlin.",
+              "ru": "Мои родители живут в Берлине."
+            }
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Das ist meine ___.",
+          "ru": "Это моя мама.",
+          "options": [
+            "Mutter",
+            "Vater",
+            "Eltern"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tiles",
+          "answer": "Meine Eltern wohnen in Berlin.",
+          "ru": "Мои родители живут в Берлине.",
+          "distract": [
+            "wohnt"
+          ]
+        }
+      ],
+      "boss": {
+        "title": "Meine Familie",
+        "intro": "Представьте родителей по фотографии.",
+        "turns": [
+          {
+            "type": "reply",
+            "who": "lena",
+            "line": "Wer ist das?",
+            "lineRu": "Кто это?",
+            "options": [
+              "Das ist mein Vater.",
+              "Ich wohne in Berlin.",
+              "Danke schön!"
+            ],
+            "answer": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-03-02",
+      "title": "Hast du Geschwister?",
+      "goal": "Спросите собеседника о братьях и сёстрах.",
+      "newWords": [
+        "bruder",
+        "schwester",
+        "geschwister"
+      ],
+      "teach": {
+        "title": "Hast du Geschwister?",
+        "text": "Geschwister — общее слово для братьев и сестёр. Для одного человека подойдут Bruder или Schwester.",
+        "rows": [
+          {
+            "de": "der Bruder",
+            "ru": "брат",
+            "word": "bruder",
+            "img": "kin-brother",
+            "ex": {
+              "de": "Mein Bruder heißt Tom.",
+              "ru": "Моего брата зовут Том."
+            }
+          },
+          {
+            "de": "die Schwester",
+            "ru": "сестра",
+            "word": "schwester",
+            "img": "kin-sister",
+            "ex": {
+              "de": "Meine Schwester heißt Lena.",
+              "ru": "Мою сестру зовут Лена."
+            }
+          },
+          {
+            "de": "die Geschwister",
+            "ru": "братья и сёстры",
+            "word": "geschwister",
+            "img": "kin-siblings",
+            "ex": {
+              "de": "Hast du Geschwister?",
+              "ru": "У тебя есть братья или сёстры?"
+            }
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Meine ___ heißt Lena.",
+          "ru": "Мою сестру зовут Лена.",
+          "options": [
+            "Schwester",
+            "Bruder",
+            "Geschwister"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tiles",
+          "answer": "Hast du Geschwister?",
+          "ru": "У тебя есть братья или сёстры?",
+          "distract": [
+            "hat"
+          ]
+        }
+      ],
+      "boss": {
+        "title": "Hast du Geschwister?",
+        "intro": "Спросите собеседника о братьях и сёстрах.",
+        "turns": [
+          {
+            "type": "reply",
+            "who": "tom",
+            "line": "Hast du Geschwister?",
+            "lineRu": "У тебя есть братья или сёстры?",
+            "options": [
+              "Ja, ich habe eine Schwester.",
+              "Ich heiße Lena.",
+              "Sie wohnt in Bonn."
+            ],
+            "answer": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-03-03",
+      "title": "Oma und Opa",
+      "goal": "Назовите старшее поколение семьи.",
+      "newWords": [
+        "oma",
+        "opa",
+        "grosseltern"
+      ],
+      "teach": {
+        "title": "Oma und Opa",
+        "text": "В разговоре говорят Oma и Opa. Вместе это die Großeltern.",
+        "rows": [
+          {
+            "de": "die Oma",
+            "ru": "бабушка",
+            "word": "oma",
+            "img": "kin-grandmother",
+            "ex": {
+              "de": "Meine Oma heißt Eva.",
+              "ru": "Мою бабушку зовут Ева."
+            }
+          },
+          {
+            "de": "der Opa",
+            "ru": "дедушка",
+            "word": "opa",
+            "img": "kin-grandfather",
+            "ex": {
+              "de": "Mein Opa heißt Max.",
+              "ru": "Моего дедушку зовут Макс."
+            }
+          },
+          {
+            "de": "die Großeltern",
+            "ru": "бабушка и дедушка",
+            "word": "grosseltern",
+            "img": "kin-grandparents",
+            "ex": {
+              "de": "Meine Großeltern wohnen in Bonn.",
+              "ru": "Мои бабушка и дедушка живут в Бонне."
+            }
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Oma und Opa sind meine ___.",
+          "ru": "Бабушка и дедушка вместе.",
+          "options": [
+            "Großeltern",
+            "Kinder",
+            "Geschwister"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tiles",
+          "answer": "Mein Opa heißt Max.",
+          "ru": "Моего дедушку зовут Макс.",
+          "distract": [
+            "meine"
+          ]
+        }
+      ],
+      "boss": {
+        "title": "Oma und Opa",
+        "intro": "Назовите старшее поколение семьи.",
+        "turns": [
+          {
+            "type": "listenDialog",
+            "q": "Wo wohnen Lenas Großeltern?",
+            "audio": [
+              {
+                "who": "lena",
+                "de": "Meine Großeltern wohnen in Bonn."
+              }
+            ],
+            "options": [
+              "Bonn",
+              "Berlin",
+              "Köln"
+            ],
+            "answer": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-03-04",
+      "title": "Wie viele Kinder?",
+      "goal": "Расскажите, сколько в семье детей.",
+      "newWords": [
+        "sohn",
+        "tochter",
+        "kind_familie"
+      ],
+      "teach": {
+        "title": "Wie viele Kinder?",
+        "text": "Один ребёнок — ein Kind. После zwei, drei и других чисел больше одного ставим Kinder.",
+        "rows": [
+          {
+            "de": "der Sohn",
+            "ru": "сын",
+            "word": "sohn",
+            "img": "kin-son",
+            "ex": {
+              "de": "Unser Sohn ist zehn Jahre alt.",
+              "ru": "Нашему сыну десять лет."
+            }
+          },
+          {
+            "de": "die Tochter",
+            "ru": "дочь",
+            "word": "tochter",
+            "img": "kin-daughter",
+            "ex": {
+              "de": "Unsere Tochter heißt Mia.",
+              "ru": "Нашу дочь зовут Миа."
+            }
+          },
+          {
+            "de": "das Kind",
+            "ru": "ребёнок",
+            "word": "kind_familie",
+            "img": "kin-child",
+            "ex": {
+              "de": "Das Kind ist drei Jahre alt.",
+              "ru": "Ребёнку три года."
+            }
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Wir haben zwei ___.",
+          "ru": "У нас двое детей.",
+          "options": [
+            "Kinder",
+            "Kind",
+            "Sohn"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tiles",
+          "answer": "Unsere Tochter heißt Mia.",
+          "ru": "Нашу дочь зовут Миа.",
+          "distract": [
+            "unser"
+          ]
+        }
+      ],
+      "boss": {
+        "title": "Wie viele Kinder?",
+        "intro": "Расскажите, сколько в семье детей.",
+        "turns": [
+          {
+            "type": "reply",
+            "who": "wagner",
+            "line": "Wie viele Kinder haben Sie?",
+            "lineRu": "Сколько у Вас детей?",
+            "options": [
+              "Ich habe zwei Kinder.",
+              "Er heißt Max.",
+              "In Bonn."
+            ],
+            "answer": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-03-05",
+      "title": "Mein oder dein?",
+      "goal": "Скажите, кому приходится родственником человек на фото.",
+      "newWords": [
+        "mein_familie",
+        "dein_familie"
+      ],
+      "teach": {
+        "title": "Mein oder dein?",
+        "text": "Перед der и das говорим mein или dein. Перед die и во множественном числе добавляем -e.",
+        "rows": [
+          {
+            "de": "mein / meine",
+            "ru": "мой / моя",
+            "word": "mein_familie",
+            "ex": {
+              "de": "Das ist mein Bruder.",
+              "ru": "Это мой брат."
+            }
+          },
+          {
+            "de": "dein / deine",
+            "ru": "твой / твоя",
+            "word": "dein_familie",
+            "ex": {
+              "de": "Ist das deine Schwester?",
+              "ru": "Это твоя сестра?"
+            }
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Das ist ___ Schwester.",
+          "ru": "Это моя сестра.",
+          "options": [
+            "meine",
+            "mein",
+            "dein"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tiles",
+          "answer": "Ist das dein Vater?",
+          "ru": "Это твой папа?",
+          "distract": [
+            "deine"
+          ]
+        }
+      ],
+      "boss": {
+        "title": "Mein oder dein?",
+        "intro": "Скажите, кому приходится родственником человек на фото.",
+        "turns": [
+          {
+            "type": "gap",
+            "text": "Sind das ___ Eltern?",
+            "ru": "Это твои родители?",
+            "options": [
+              "deine",
+              "dein",
+              "mein"
+            ],
+            "answer": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-03-06",
+      "title": "Sein oder ihr?",
+      "goal": "Представьте родственников Лены и Тома.",
+      "newWords": [
+        "sein_familie",
+        "ihr_familie"
+      ],
+      "teach": {
+        "title": "Sein oder ihr?",
+        "text": "О папе Тома скажите sein Vater, о папе Лены — ihr Vater. О маме получится seine Mutter или ihre Mutter.",
+        "rows": [
+          {
+            "de": "sein / seine",
+            "ru": "его (чей?)",
+            "word": "sein_familie",
+            "ex": {
+              "de": "Tom und seine Mutter wohnen hier.",
+              "ru": "Том и его мама живут здесь."
+            }
+          },
+          {
+            "de": "ihr / ihre",
+            "ru": "её (чей?)",
+            "word": "ihr_familie",
+            "ex": {
+              "de": "Lena und ihr Bruder wohnen hier.",
+              "ru": "Лена и её брат живут здесь."
+            }
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Das ist Tom. ___ Schwester heißt Lena.",
+          "ru": "Это Том. Его сестру зовут Лена.",
+          "options": [
+            "Seine",
+            "Ihre",
+            "Sein"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tiles",
+          "answer": "Lena und ihr Bruder wohnen hier.",
+          "ru": "Лена и её брат живут здесь.",
+          "distract": [
+            "ihre"
+          ]
+        }
+      ],
+      "boss": {
+        "title": "Sein oder ihr?",
+        "intro": "Представьте родственников Лены и Тома.",
+        "turns": [
+          {
+            "type": "gap",
+            "text": "Lena zeigt ein Foto. Das ist ___ Vater.",
+            "ru": "Лена показывает своего папу.",
+            "options": [
+              "ihr",
+              "ihre",
+              "sein"
+            ],
+            "answer": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-03-07",
+      "title": "Ich habe einen Bruder",
+      "goal": "Ответьте на вопрос о составе семьи.",
+      "newWords": [
+        "einen_bruder",
+        "eine_schwester"
+      ],
+      "teach": {
+        "title": "Ich habe einen Bruder",
+        "text": "После haben форма ein у существительных мужского рода меняется на einen. Для eine Schwester и ein Kind форма сохраняется.",
+        "rows": [
+          {
+            "de": "einen Bruder haben",
+            "ru": "иметь брата",
+            "word": "einen_bruder",
+            "ex": {
+              "de": "Ich habe einen Bruder.",
+              "ru": "У меня есть брат."
+            }
+          },
+          {
+            "de": "eine Schwester haben",
+            "ru": "иметь сестру",
+            "word": "eine_schwester",
+            "ex": {
+              "de": "Ich habe eine Schwester.",
+              "ru": "У меня есть сестра."
+            }
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Ich habe ___ Bruder.",
+          "ru": "У меня есть брат.",
+          "options": [
+            "einen",
+            "ein",
+            "eine"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tiles",
+          "answer": "Ich habe eine Schwester.",
+          "ru": "У меня есть сестра.",
+          "distract": [
+            "einen"
+          ]
+        }
+      ],
+      "boss": {
+        "title": "Ich habe einen Bruder",
+        "intro": "Ответьте на вопрос о составе семьи.",
+        "turns": [
+          {
+            "type": "gap",
+            "text": "Tom hat ___ Kind.",
+            "ru": "У Тома есть ребёнок.",
+            "options": [
+              "ein",
+              "einen",
+              "eine"
+            ],
+            "answer": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-03-08",
+      "title": "Keine Geschwister",
+      "goal": "Скажите, кого в семье нет.",
+      "newWords": [
+        "einzelkind",
+        "keine_kinder"
+      ],
+      "teach": {
+        "title": "Keine Geschwister",
+        "text": "После haben скажите keinen Bruder, keine Schwester или kein Kind. Для множественного числа подойдёт keine Kinder.",
+        "rows": [
+          {
+            "de": "das Einzelkind",
+            "ru": "единственный ребёнок в семье",
+            "word": "einzelkind",
+            "ex": {
+              "de": "Ich bin Einzelkind.",
+              "ru": "Я единственный ребёнок в семье."
+            }
+          },
+          {
+            "de": "keine Kinder",
+            "ru": "нет детей",
+            "word": "keine_kinder",
+            "ex": {
+              "de": "Wir haben keine Kinder.",
+              "ru": "У нас нет детей."
+            }
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Mia hat ___ Bruder.",
+          "ru": "У Мии нет брата.",
+          "options": [
+            "keinen",
+            "kein",
+            "keine"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tiles",
+          "answer": "Wir haben keine Kinder.",
+          "ru": "У нас нет детей.",
+          "distract": [
+            "keinen"
+          ]
+        }
+      ],
+      "boss": {
+        "title": "Keine Geschwister",
+        "intro": "Скажите, кого в семье нет.",
+        "turns": [
+          {
+            "type": "reply",
+            "who": "lena",
+            "line": "Hast du Geschwister?",
+            "lineRu": "У тебя есть братья или сёстры?",
+            "options": [
+              "Nein, ich bin Einzelkind.",
+              "Ich wohne allein in Bonn.",
+              "Sie heißt Eva."
+            ],
+            "answer": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-03-09",
+      "title": "Familienstand",
+      "goal": "Заполните поле о семейном положении за персонажа.",
+      "newWords": [
+        "ledig",
+        "verheiratet",
+        "geschieden"
+      ],
+      "teach": {
+        "title": "Familienstand",
+        "text": "В анкете Familienstand означает семейное положение. В разговоре используйте ich bin, а для пары — wir sind.",
+        "rows": [
+          {
+            "de": "ledig",
+            "ru": "не в браке",
+            "word": "ledig",
+            "ex": {
+              "de": "Ich bin ledig.",
+              "ru": "Я не в браке."
+            }
+          },
+          {
+            "de": "verheiratet",
+            "ru": "в браке",
+            "word": "verheiratet",
+            "ex": {
+              "de": "Wir sind verheiratet.",
+              "ru": "Мы женаты."
+            }
+          },
+          {
+            "de": "geschieden",
+            "ru": "в разводе",
+            "word": "geschieden",
+            "ex": {
+              "de": "Paul ist geschieden.",
+              "ru": "Пауль в разводе."
+            }
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Paul ist ___.",
+          "ru": "Пауль в разводе.",
+          "options": [
+            "geschieden",
+            "ledig",
+            "verheiratet"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tiles",
+          "answer": "Wir sind verheiratet.",
+          "ru": "Мы женаты.",
+          "distract": [
+            "bin"
+          ]
+        }
+      ],
+      "boss": {
+        "title": "Familienstand",
+        "intro": "Заполните поле о семейном положении за персонажа.",
+        "turns": [
+          {
+            "type": "tf",
+            "text": "Eva ist ledig. Ihre Schwester ist verheiratet.",
+            "statement": "Eva ist verheiratet.",
+            "answer": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-03-10",
+      "title": "Zu Besuch",
+      "goal": "Расскажите, где живут родные и кого вы навещаете.",
+      "newWords": [
+        "zusammen",
+        "besuchen"
+      ],
+      "teach": {
+        "title": "Zu Besuch",
+        "text": "После besuchen сразу называем человека: Wir besuchen Oma. Слово zusammen в простом сообщении часто стоит в конце.",
+        "rows": [
+          {
+            "de": "zusammen",
+            "ru": "вместе",
+            "word": "zusammen",
+            "ex": {
+              "de": "Wir wohnen zusammen.",
+              "ru": "Мы живём вместе."
+            }
+          },
+          {
+            "de": "besuchen",
+            "ru": "навещать",
+            "word": "besuchen",
+            "ex": {
+              "de": "Wir besuchen Oma.",
+              "ru": "Мы навещаем бабушку."
+            }
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Wir ___ Oma.",
+          "ru": "Мы навещаем бабушку.",
+          "options": [
+            "besuchen",
+            "wohnen",
+            "heißt"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tiles",
+          "answer": "Wir wohnen zusammen.",
+          "ru": "Мы живём вместе.",
+          "distract": [
+            "wohnt"
+          ]
+        }
+      ],
+      "boss": {
+        "title": "Zu Besuch",
+        "intro": "Расскажите, где живут родные и кого вы навещаете.",
+        "turns": [
+          {
+            "type": "listenDialog",
+            "q": "Wo wohnt Tom?",
+            "audio": [
+              {
+                "who": "lena",
+                "de": "Tom wohnt in Bonn. Am Sonntag besucht er seine Schwester in Berlin."
+              }
+            ],
+            "options": [
+              "Bonn",
+              "Berlin",
+              "Hamburg"
+            ],
+            "answer": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-03-11",
+      "title": "Eine Einladung lesen",
+      "goal": "Прочитайте приглашение и найдите, кто придёт и когда.",
+      "newWords": [
+        "einladung",
+        "sonntag"
+      ],
+      "teach": {
+        "title": "Eine Einladung lesen",
+        "text": "В коротком сообщении сначала найдите отправителя и день встречи. Am Sonntag означает «в воскресенье».",
+        "rows": [
+          {
+            "de": "die Einladung",
+            "ru": "приглашение",
+            "word": "einladung",
+            "img": "envelope",
+            "ex": {
+              "de": "Danke für die Einladung!",
+              "ru": "Спасибо за приглашение!"
+            }
+          },
+          {
+            "de": "der Sonntag",
+            "ru": "воскресенье",
+            "word": "sonntag",
+            "img": "calendar",
+            "ex": {
+              "de": "Am Sonntag kommen meine Eltern.",
+              "ru": "В воскресенье приедут мои родители."
+            }
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "tf",
+          "text": "Liebe Lena, am Sonntag um drei Uhr besuchen wir Oma in Bonn. Dein Bruder Tom",
+          "statement": "Tom und Lena besuchen Oma.",
+          "answer": true
+        },
+        {
+          "type": "tf",
+          "text": "Liebe Lena, am Sonntag um drei Uhr besuchen wir Oma in Bonn. Dein Bruder Tom",
+          "statement": "Der Besuch ist am Samstag.",
+          "answer": false
+        }
+      ],
+      "boss": {
+        "title": "Eine Einladung lesen",
+        "intro": "Прочитайте приглашение и найдите, кто придёт и когда.",
+        "turns": [
+          {
+            "type": "tiles",
+            "answer": "Am Sonntag besuchen wir Oma.",
+            "ru": "В воскресенье мы навещаем бабушку.",
+            "distract": [
+              "hat"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-03-12",
+      "reviewWords": ["bruder", "schwester", "eltern"],
+      "title": "Familie an der Rezeption",
+      "goal": "Примите гостя в хостеле и представьте семью тремя фразами.",
+      "newWords": [],
+      "exercises": [
+        {
+          "type": "listenDialog",
+          "q": "Wer kommt ins Hostel?",
+          "audio": [
+            {
+              "who": "tom",
+              "de": "Guten Tag. Meine Schwester und ich haben ein Zimmer."
+            }
+          ],
+          "options": [
+            "Tom und seine Schwester",
+            "Tom und seine Eltern",
+            "Tom und sein Sohn"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "form",
+          "task": "Послушайте гостя и заполните его карточку. Телефон можно записать с пробелами.",
+          "intro": "Brezelhaus · Rezeption",
+          "audio": [
+            {
+              "who": "tom",
+              "de": "Guten Tag! Ich heiße Tom. Ich bin dreiundzwanzig Jahre alt."
+            },
+            {
+              "who": "tom",
+              "de": "Meine Telefonnummer ist null drei null, vier fünf, sechs sieben."
+            },
+            {
+              "who": "tom",
+              "de": "Meine Schwester heißt Lena."
+            }
+          ],
+          "formTitle": "Gästekarte",
+          "fields": [
+            {
+              "label": "Vorname",
+              "accept": [
+                "Tom"
+              ]
+            },
+            {
+              "label": "Alter",
+              "format": "exact",
+              "accept": [
+                "23",
+                "23 Jahre",
+                "dreiundzwanzig"
+              ]
+            },
+            {
+              "label": "Telefonnummer",
+              "format": "phone",
+              "accept": [
+                "030 45 67"
+              ]
+            },
+            {
+              "label": "Name der Schwester",
+              "accept": [
+                "Lena"
+              ],
+              "format": "exact"
+            }
+          ]
+        }
+      ],
+      "boss": {
+        "title": "Meine Familie",
+        "intro": "Примите гостя в хостеле и представьте семью тремя фразами.",
+        "turns": [
+          {
+            "type": "speakCard",
+            "q": "Представьте семью тремя фразами",
+            "sub": "Назовите родственника, скажите, как его зовут, и сообщите, где он живёт. Можно говорить от лица Лены.",
+            "placeholder": "Das ist … Er / Sie heißt … Er / Sie wohnt in …",
+            "points": [
+              {
+                "label": "Wer?",
+                "re": "\\b(mein(e|en)?|unser(e|en)?|ein(e|en)?) (bruder|schwester|vater|mutter|sohn|tochter|kind|opa|oma)\\b",
+                "model": "Das ist mein Bruder."
+              },
+              {
+                "label": "Name?",
+                "re": "\\b(heisst|name ist) [a-z]+",
+                "model": "Er heißt Tom."
+              },
+              {
+                "label": "Wohnort?",
+                "re": "\\b(wohnt|lebt) in [a-z]+",
+                "model": "Er wohnt in Berlin."
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "story": {
+    "title": "Das alte Foto",
+    "art": "album",
+    "newWords": [
+      "Foto",
+      "Junge"
+    ],
+    "glossary": {
+      "Foto": "фотография",
+      "Junge": "мальчик",
+      "eure": "ваша (для нескольких собеседников)",
+      "zeigt": "показывает"
+    },
+    "sentences": [
+      {
+        "who": "lena",
+        "de": "Am Sonntag besuchen Tom und ich unsere Großeltern.",
+        "ru": "В воскресенье мы с Томом навещаем бабушку и дедушку."
+      },
+      {
+        "who": "lena",
+        "de": "Oma zeigt uns ein Foto.",
+        "ru": "Бабушка показывает нам фото."
+      },
+      {
+        "who": "tom",
+        "de": "Wer ist das Kind auf dem Foto?",
+        "ru": "Кто этот ребёнок на фотографии?"
+      },
+      {
+        "who": "woman",
+        "de": "Das ist eure Mutter. Hier ist sie drei Jahre alt.",
+        "ru": "Это ваша мама. Здесь ей три года."
+      },
+      {
+        "who": "lena",
+        "de": "Und wer ist der Junge?",
+        "ru": "А кто этот мальчик?"
+      },
+      {
+        "who": "woman",
+        "de": "Das ist ihr Bruder Paul.",
+        "ru": "Это её брат Пауль."
+      }
+    ],
+    "questions": [
+      {
+        "type": "tf",
+        "text": "",
+        "statement": "Tom und Lena besuchen ihre Großeltern.",
+        "answer": true
+      },
+      {
+        "type": "tf",
+        "text": "",
+        "statement": "Das Mädchen auf dem Foto ist Lena.",
+        "answer": false
+      },
+      {
+        "type": "tf",
+        "text": "",
+        "statement": "Paul ist der Bruder von Lenas Mutter.",
+        "answer": true
+      }
+    ],
+    "teaser": "Теперь примите семью в хостеле и заполните гостевую карточку."
+  },
+  "test": {
+    "title": "Willkommen im Brezelhaus!",
+    "goal": "Поймите разговор, прочитайте записку, заполните анкету со слуха и представьте семью.",
+    "parts": [
+      {
+        "id": "hoeren",
+        "title": "Аудирование",
+        "badge": "Hören",
+        "max": 25,
+        "intro": "Послушайте гостей и выберите верный ответ.",
+        "items": [
+          {
+            "type": "listenDialog",
+            "q": "Wie alt ist Lenas Sohn?",
+            "audio": [
+              {
+                "who": "lena",
+                "de": "Mein Bruder Tom ist dreiundzwanzig. Mein Sohn ist drei."
+              }
+            ],
+            "options": [
+              "3",
+              "23",
+              "13"
+            ],
+            "answer": 0
+          },
+          {
+            "type": "listenDialog",
+            "q": "Wo wohnen die Eltern?",
+            "audio": [
+              {
+                "who": "tom",
+                "de": "Meine Eltern wohnen in Bonn. Ich wohne in Berlin."
+              }
+            ],
+            "options": [
+              "Bonn",
+              "Berlin",
+              "Hamburg"
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "id": "lesen",
+        "title": "Чтение",
+        "badge": "Lesen",
+        "max": 25,
+        "intro": "Прочитайте записку Лены и проверьте утверждения.",
+        "items": [
+          {
+            "type": "tf",
+            "text": "Liebe Eva, am Sonntag kommen meine Eltern nach Berlin. Mein Bruder bleibt in Bonn. Bis bald! Lena",
+            "statement": "Lenas Eltern kommen am Sonntag.",
+            "answer": true
+          },
+          {
+            "type": "tf",
+            "text": "Liebe Eva, am Sonntag kommen meine Eltern nach Berlin. Mein Bruder bleibt in Bonn. Bis bald! Lena",
+            "statement": "Lenas Bruder kommt auch nach Berlin.",
+            "answer": false
+          }
+        ]
+      },
+      {
+        "id": "schreiben",
+        "title": "Письмо",
+        "badge": "Schreiben",
+        "max": 25,
+        "intro": "Впишите данные гостя со слуха.",
+        "items": [
+          {
+            "type": "form",
+            "task": "Послушайте гостя и заполните его карточку. Телефон можно записать с пробелами.",
+            "intro": "Brezelhaus · Rezeption",
+            "audio": [
+              {
+                "who": "tom",
+                "de": "Guten Tag! Ich heiße Tom. Ich bin dreiundzwanzig Jahre alt."
+              },
+              {
+                "who": "tom",
+                "de": "Meine Telefonnummer ist null drei null, vier fünf, sechs sieben."
+              },
+              {
+                "who": "tom",
+                "de": "Meine Schwester heißt Lena."
+              }
+            ],
+            "formTitle": "Gästekarte",
+            "fields": [
+              {
+                "label": "Vorname",
+                "accept": [
+                  "Tom"
+                ]
+              },
+              {
+                "label": "Alter",
+                "format": "exact",
+                "accept": [
+                  "23",
+                  "23 Jahre",
+                  "dreiundzwanzig"
+                ]
+              },
+              {
+                "label": "Telefonnummer",
+                "format": "phone",
+                "accept": [
+                  "030 45 67"
+                ]
+              },
+              {
+                "label": "Name der Schwester",
+                "accept": [
+                  "Lena"
+                ],
+                "format": "exact"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sprechen",
+        "title": "Говорение",
+        "badge": "Sprechen",
+        "max": 25,
+        "intro": "Представьте свою или вымышленную семью.",
+        "items": [
+          {
+            "type": "speakCard",
+            "q": "Представьте семью тремя фразами",
+            "sub": "Назовите родственника, скажите, как его зовут, и сообщите, где он живёт. Можно говорить от лица Лены.",
+            "placeholder": "Das ist … Er / Sie heißt … Er / Sie wohnt in …",
+            "points": [
+              {
+                "label": "Wer?",
+                "re": "\\b(mein(e|en)?|unser(e|en)?|ein(e|en)?) (bruder|schwester|vater|mutter|sohn|tochter|kind|opa|oma)\\b",
+                "model": "Das ist mein Bruder."
+              },
+              {
+                "label": "Name?",
+                "re": "\\b(heisst|name ist) [a-z]+",
+                "model": "Er heißt Tom."
+              },
+              {
+                "label": "Wohnort?",
+                "re": "\\b(wohnt|lebt) in [a-z]+",
+                "model": "Er wohnt in Berlin."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

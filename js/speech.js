@@ -6,6 +6,7 @@ import { setting } from './store.js';
 let audioMap = {};
 let voices = [];
 let current = null;
+let playbackId = 0, finishCurrent = null;
 
 export async function initSpeech() {
   try {
@@ -52,6 +53,8 @@ function pickVoice(pref) {
 }
 
 export function stop() {
+  playbackId++;
+  finishCurrent?.();
   try { speechSynthesis.cancel(); } catch { /* ignore */ }
   if (current) { current.pause(); current = null; }
 }
@@ -67,9 +70,11 @@ export function say(text, { who = '', slow = false } = {}) {
     return new Promise(res => {
       const a = new Audio(`audio/${file}`);
       a.playbackRate = slowMode ? 0.72 : 1;
-      a.onended = a.onerror = () => res();
+      const finish = () => { if (finishCurrent === finish) finishCurrent = null; res(); };
+      finishCurrent = finish;
+      a.onended = a.onerror = finish;
       current = a;
-      a.play().catch(() => res());
+      a.play().catch(finish);
     });
   }
   if (!('speechSynthesis' in window)) return Promise.resolve();
@@ -82,7 +87,13 @@ export function say(text, { who = '', slow = false } = {}) {
     u.pitch = st.pitch || 1;
     u.rate = (st.rate || 0.95) * (slowMode ? 0.62 : 1);
     let done = false;
-    const finish = () => { if (!done) { done = true; res(); } };
+    const finish = () => {
+      if (done) return;
+      done = true;
+      if (finishCurrent === finish) finishCurrent = null;
+      res();
+    };
+    finishCurrent = finish;
     u.onend = finish; u.onerror = finish;
     // Подстраховка: некоторые браузеры не присылают onend.
     setTimeout(finish, 1200 + clean.length * 140 * (slowMode ? 1.7 : 1));
@@ -93,8 +104,12 @@ export function say(text, { who = '', slow = false } = {}) {
 export async function sayLines(lines, onLine) {
   for (let i = 0; i < lines.length; i++) {
     onLine?.(i);
-    await say(lines[i].de, { who: lines[i].who });
+    const playing = say(lines[i].de, { who: lines[i].who });
+    const id = playbackId;
+    await playing;
+    if (playbackId !== id) break;
     await new Promise(r => setTimeout(r, 250));
+    if (playbackId !== id) break;
   }
   onLine?.(-1);
 }

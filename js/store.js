@@ -2,6 +2,7 @@
 const KEY = 'brezel.progress.v1';
 
 const fresh = () => ({
+  lessonDrafts: {},  // Незавершённые уроки на этом устройстве, по языку и id.
   xp: 0,
   streak: 0,
   lastDay: null,
@@ -34,11 +35,20 @@ function load() {
   }
 }
 
+function flush() {
+  try { localStorage.setItem(KEY, JSON.stringify(state)); } catch { /* приватный режим или нет места */ }
+}
+
+export function setLessonDraft(key, draft) {
+  if (draft) state.lessonDrafts[key] = draft;
+  else delete state.lessonDrafts[key];
+  clearTimeout(saveT);
+  flush();
+}
+
 export function save() {
   clearTimeout(saveT);
-  saveT = setTimeout(() => {
-    try { localStorage.setItem(KEY, JSON.stringify(state)); } catch { /* приватный режим или нет места */ }
-  }, 120);
+  saveT = setTimeout(flush, 120);
   listeners.forEach(fn => fn(state));
 }
 
