@@ -1,0 +1,1696 @@
+{
+  "id": "a1-05",
+  "title": "В кафе",
+  "words": [
+    {"id":"cafe","de":"Café","art":"das","plural":"Cafés","ru":"кафе","kind":"noun","ex":{"de":"Das Café ist heute offen.","ru":"Кафе сегодня открыто."}},
+    {"id":"tisch","de":"Tisch","art":"der","plural":"Tische","ru":"стол","kind":"noun","ex":{"de":"Ist der Tisch am Fenster frei?","ru":"Стол у окна свободен?"}},
+    {"id":"frei_cafe","de":"frei","ru":"свободный, незанятый","kind":"adj","ex":{"de":"Dieser Platz ist frei.","ru":"Это место свободно."}},
+    {"id":"speisekarte","de":"Speisekarte","art":"die","plural":"Speisekarten","ru":"меню","kind":"noun","ex":{"de":"Die Speisekarte, bitte.","ru":"Меню, пожалуйста."}},
+    {"id":"kaffee","de":"Kaffee","art":"der","ru":"кофе","img":"cafe-coffee","kind":"noun","ex":{"de":"Für mich einen Kaffee, bitte.","ru":"Мне кофе, пожалуйста."}},
+    {"id":"tee","de":"Tee","art":"der","ru":"чай","img":"cafe-tea","kind":"noun","ex":{"de":"Der Tee ist heiß.","ru":"Чай горячий."}},
+    {"id":"wasser","de":"Wasser","art":"das","ru":"вода","img":"cafe-water","kind":"noun","ex":{"de":"Das Wasser ist kalt.","ru":"Вода холодная."}},
+    {"id":"moechten","de":"möchten","ru":"хотеть (вежливо)","kind":"verb","ex":{"de":"Was möchten Sie trinken?","ru":"Что бы вы хотели выпить?"}},
+    {"id":"trinken","de":"trinken","ru":"пить","kind":"verb","ex":{"de":"Wir trinken Tee.","ru":"Мы пьём чай."}},
+    {"id":"nehmen","de":"nehmen","ru":"брать, выбирать","kind":"verb","ex":{"de":"Ich nehme einen Tee.","ru":"Я возьму чай."}},
+    {"id":"kuchen","de":"Kuchen","art":"der","plural":"Kuchen","ru":"пирог, торт","kind":"noun","ex":{"de":"Der Kuchen ist frisch.","ru":"Пирог свежий."}},
+    {"id":"broetchen","de":"Brötchen","art":"das","plural":"Brötchen","ru":"булочка","kind":"noun","ex":{"de":"Ein Brötchen, bitte.","ru":"Одну булочку, пожалуйста."}},
+    {"id":"stueck","de":"Stück","art":"das","plural":"Stücke","ru":"кусок, штука","kind":"noun","ex":{"de":"Ein Stück Kuchen, bitte.","ru":"Кусок пирога, пожалуйста."}},
+    {"id":"orangensaft","de":"Orangensaft","art":"der","ru":"апельсиновый сок","img":"cafe-juice","kind":"noun","ex":{"de":"Ich möchte einen Orangensaft.","ru":"Я хочу апельсиновый сок."}},
+    {"id":"limonade","de":"Limonade","art":"die","plural":"Limonaden","ru":"лимонад","kind":"noun","ex":{"de":"Ich nehme eine Limonade.","ru":"Я возьму лимонад."}},
+    {"id":"eis","de":"Eis","art":"das","ru":"мороженое","kind":"noun","ex":{"de":"Ein Eis für mich, bitte.","ru":"Мне одно мороженое, пожалуйста."}},
+    {"id":"milch","de":"Milch","art":"die","ru":"молоко","kind":"noun","ex":{"de":"Ich trinke Kaffee mit Milch.","ru":"Я пью кофе с молоком."}},
+    {"id":"zucker","de":"Zucker","art":"der","ru":"сахар","kind":"noun","ex":{"de":"Der Zucker ist auf dem Tisch.","ru":"Сахар на столе."}},
+    {"id":"ohne","de":"ohne","ru":"без","kind":"prep","ex":{"de":"Für mich ohne Zucker, bitte.","ru":"Мне без сахара, пожалуйста."}},
+    {"id":"kosten","de":"kosten","ru":"стоить","kind":"verb","ex":{"de":"Was kostet der Kaffee?","ru":"Сколько стоит кофе?"}},
+    {"id":"euro","de":"Euro","art":"der","plural":"Euro","ru":"евро","kind":"noun","ex":{"de":"Der Tee kostet zwei Euro.","ru":"Чай стоит два евро."}},
+    {"id":"cent","de":"Cent","art":"der","plural":"Cent","ru":"цент","kind":"noun","ex":{"de":"Das sind fünfzig Cent.","ru":"Это пятьдесят центов."}},
+    {"id":"bestellen","de":"bestellen","ru":"заказывать","kind":"verb","ex":{"de":"Wir möchten bestellen.","ru":"Мы хотим сделать заказ."}},
+    {"id":"bestellung","de":"Bestellung","art":"die","plural":"Bestellungen","ru":"заказ","kind":"noun","ex":{"de":"Ist das Ihre Bestellung?","ru":"Это ваш заказ?"}},
+    {"id":"noch_etwas","de":"noch etwas","ru":"что-нибудь ещё","kind":"phrase","ex":{"de":"Möchten Sie noch etwas?","ru":"Хотите что-нибудь ещё?"}},
+    {"id":"rechnung","de":"Rechnung","art":"die","plural":"Rechnungen","ru":"счёт к оплате","kind":"noun","ex":{"de":"Die Rechnung, bitte.","ru":"Счёт, пожалуйста."}},
+    {"id":"zahlen","de":"zahlen","ru":"платить","kind":"verb","ex":{"de":"Wir möchten zahlen.","ru":"Мы хотели бы заплатить."}},
+    {"id":"bringen","de":"bringen","ru":"приносить","kind":"verb","ex":{"de":"Können Sie mir die Rechnung bringen?","ru":"Вы можете принести мне счёт?"}},
+    {"id":"bar","de":"bar","ru":"наличными","kind":"adv","ex":{"de":"Ich zahle bar.","ru":"Я плачу наличными."}},
+    {"id":"mit_karte","de":"mit Karte","ru":"картой (при оплате)","kind":"phrase","ex":{"de":"Kann ich mit Karte zahlen?","ru":"Можно заплатить картой?"}},
+    {"id":"getrennt","de":"getrennt","ru":"раздельно","kind":"adv","ex":{"de":"Wir zahlen getrennt.","ru":"Мы заплатим по отдельности."}},
+    {"id":"stimmt_so","de":"Stimmt so!","ru":"сдачи не надо","kind":"phrase","ex":{"de":"Vier Euro. Stimmt so!","ru":"Четыре евро. Сдачи не надо!"}}
+  ],
+  "lessons": [
+    {
+      "id": "a1-05-01",
+      "title": "Ein Tisch für zwei",
+      "goal": "Найдите свободный столик и попросите меню.",
+      "newWords": [
+        "cafe",
+        "tisch",
+        "frei_cafe",
+        "speisekarte"
+      ],
+      "reviewWords": [
+        "bitte"
+      ],
+      "teach": {
+        "title": "Ein Tisch für zwei",
+        "text": "Свободен ли столик, спрашивают так: Ist dieser Tisch frei? Чтобы попросить предмет, достаточно назвать его и добавить bitte.",
+        "rows": [
+          {
+            "de": "das Café",
+            "ru": "кафе",
+            "word": "cafe",
+            "ex": {
+              "de": "Das Café ist heute offen.",
+              "ru": "Кафе сегодня открыто."
+            }
+          },
+          {
+            "de": "der Tisch",
+            "ru": "стол",
+            "word": "tisch",
+            "ex": {
+              "de": "Ist der Tisch am Fenster frei?",
+              "ru": "Стол у окна свободен?"
+            }
+          },
+          {
+            "de": "frei",
+            "ru": "свободный, незанятый",
+            "word": "frei_cafe",
+            "ex": {
+              "de": "Dieser Platz ist frei.",
+              "ru": "Это место свободно."
+            }
+          },
+          {
+            "de": "die Speisekarte",
+            "ru": "меню",
+            "word": "speisekarte",
+            "ex": {
+              "de": "Die Speisekarte, bitte.",
+              "ru": "Меню, пожалуйста."
+            }
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "reply",
+          "who": "woman",
+          "line": "Guten Tag! Für wie viele Personen?",
+          "lineRu": "Добрый день! На сколько человек?",
+          "options": [
+            "Für zwei, bitte.",
+            "Zwei Euro, bitte.",
+            "Zwei Kaffee, bitte."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "text": "Ist dieser Tisch ___?",
+          "ru": "Этот стол свободен?",
+          "options": [
+            "heiß",
+            "frei",
+            "klein"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "tiles",
+          "ru": "Принесите меню, пожалуйста. (Короткая просьба.)",
+          "answer": "Die Speisekarte, bitte.",
+          "distract": [
+            "Der"
+          ]
+        }
+      ],
+      "boss": {
+        "title": "Am Fenster",
+        "intro": "Найдите свободный столик и попросите меню.",
+        "turns": [
+          {
+            "type": "listenDialog",
+            "q": "Welcher Tisch ist frei?",
+            "audio": [
+              {
+                "who": "lena",
+                "de": "Ist der Tisch an der Tür frei?"
+              },
+              {
+                "who": "m",
+                "de": "Nein, aber der Tisch am Fenster ist frei."
+              }
+            ],
+            "options": [
+              "Der Tisch an der Tür",
+              "Der Tisch am Fenster",
+              "Kein Tisch"
+            ],
+            "answer": 1,
+            "maxPlays": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-05-02",
+      "title": "Was trinken Sie?",
+      "goal": "Различите три напитка на слух и закажите один из них.",
+      "newWords": [
+        "kaffee",
+        "tee",
+        "wasser"
+      ],
+      "reviewWords": [
+        "speisekarte"
+      ],
+      "teach": {
+        "title": "Was trinken Sie?",
+        "text": "В заказе слова einen Kaffee и einen Tee означают одну порцию. Воды можно попросить коротко: Wasser, bitte.",
+        "rows": [
+          {
+            "de": "Was möchten Sie trinken?",
+            "ru": "Что бы вы хотели выпить?"
+          },
+          {
+            "de": "Für mich einen Tee, bitte.",
+            "ru": "Мне чай, пожалуйста."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Für mich ___ Kaffee, bitte.",
+          "ru": "Мне одну порцию кофе, пожалуйста.",
+          "options": [
+            "einen",
+            "eine",
+            "ein"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tiles",
+          "ru": "Мы пьём чай.",
+          "answer": "Wir trinken Tee.",
+          "distract": [
+            "Wasser"
+          ]
+        },
+        {
+          "type": "listenDialog",
+          "q": "Was trinkt Tom?",
+          "audio": [
+            {
+              "who": "woman",
+              "de": "Kaffee oder Tee?"
+            },
+            {
+              "who": "tom",
+              "de": "Für mich einen Tee, bitte."
+            }
+          ],
+          "options": [
+            "Kaffee",
+            "Wasser",
+            "Tee"
+          ],
+          "answer": 2,
+          "maxPlays": 2
+        }
+      ],
+      "boss": {
+        "title": "Die erste Runde",
+        "intro": "Различите три напитка на слух и закажите один из них.",
+        "turns": [
+          {
+            "type": "reply",
+            "who": "woman",
+            "line": "Und was möchten Sie? Einen Kaffee?",
+            "lineRu": "А вы что хотите? Кофе?",
+            "options": [
+              "Ja, einen Kaffee.",
+              "Nein, lieber ein Wasser, bitte.",
+              "Nein, lieber einen Tee, bitte."
+            ],
+            "answer": 1,
+            "situation": "Ответьте, что предпочитаете воду."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-05-03",
+      "title": "Ich möchte …",
+      "goal": "Сделайте заказ от себя и от двух гостей.",
+      "newWords": [
+        "moechten",
+        "trinken",
+        "nehmen"
+      ],
+      "reviewWords": [
+        "kaffee",
+        "tee"
+      ],
+      "teach": {
+        "title": "Ich möchte …",
+        "text": "Сравните ich möchte, du möchtest и wir möchten. Если добавляете действие, ставьте его в конце: Wir möchten Tee trinken.",
+        "rows": [
+          {
+            "de": "möchten",
+            "ru": "хотеть (вежливо)",
+            "word": "moechten",
+            "ex": {
+              "de": "Was möchten Sie trinken?",
+              "ru": "Что бы вы хотели выпить?"
+            }
+          },
+          {
+            "de": "trinken",
+            "ru": "пить",
+            "word": "trinken",
+            "ex": {
+              "de": "Wir trinken Tee.",
+              "ru": "Мы пьём чай."
+            }
+          },
+          {
+            "de": "nehmen",
+            "ru": "брать, выбирать",
+            "word": "nehmen",
+            "ex": {
+              "de": "Ich nehme einen Tee.",
+              "ru": "Я возьму чай."
+            }
+          },
+          {
+            "de": "ich möchte · du möchtest · wir möchten",
+            "ru": "я хотел бы · ты хотел бы · мы хотели бы"
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Wir ___ bestellen.",
+          "ru": "Мы хотели бы сделать заказ.",
+          "options": [
+            "möchte",
+            "möchten",
+            "möchtest"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "gap",
+          "text": "Was ___ du trinken?",
+          "ru": "Что бы ты хотел выпить?",
+          "options": [
+            "möchten",
+            "möchte",
+            "möchtest"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "tiles",
+          "ru": "Я хотел бы выпить чай.",
+          "answer": "Ich möchte Tee trinken.",
+          "distract": [
+            "möchten"
+          ]
+        }
+      ],
+      "boss": {
+        "title": "Für uns beide",
+        "intro": "Сделайте заказ от себя и от двух гостей.",
+        "turns": [
+          {
+            "type": "reply",
+            "who": "m",
+            "line": "Und für Ihre Freundin?",
+            "lineRu": "А для вашей подруги?",
+            "options": [
+              "Für sie einen Kaffee, bitte.",
+              "Sie kommt aus Berlin.",
+              "Für mich einen Tee."
+            ],
+            "answer": 0,
+            "situation": "Закажите ей кофе."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-05-04",
+      "title": "Ein Stück Kuchen",
+      "goal": "Выберите выпечку и уточните количество.",
+      "newWords": [
+        "kuchen",
+        "broetchen",
+        "stueck"
+      ],
+      "reviewWords": [
+        "nehmen"
+      ],
+      "teach": {
+        "title": "Ein Stück Kuchen",
+        "text": "Ein Stück Kuchen — один кусок пирога. После числа в таком заказе остаётся Stück: zwei Stück Kuchen. У Brötchen единственное и множественное число звучат одинаково.",
+        "rows": [
+          {
+            "de": "der Kuchen",
+            "ru": "пирог, торт",
+            "word": "kuchen",
+            "ex": {
+              "de": "Der Kuchen ist frisch.",
+              "ru": "Пирог свежий."
+            }
+          },
+          {
+            "de": "das Brötchen",
+            "ru": "булочка",
+            "word": "broetchen",
+            "ex": {
+              "de": "Ein Brötchen, bitte.",
+              "ru": "Одну булочку, пожалуйста."
+            }
+          },
+          {
+            "de": "das Stück",
+            "ru": "кусок, штука",
+            "word": "stueck",
+            "ex": {
+              "de": "Ein Stück Kuchen, bitte.",
+              "ru": "Кусок пирога, пожалуйста."
+            }
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Ein ___ Kuchen, bitte.",
+          "ru": "Один кусок пирога, пожалуйста.",
+          "options": [
+            "Stück",
+            "Tisch",
+            "Glas"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tiles",
+          "ru": "Мы возьмём две булочки.",
+          "answer": "Wir nehmen zwei Brötchen.",
+          "distract": [
+            "ein"
+          ]
+        },
+        {
+          "type": "tf",
+          "text": "Auf dem Teller liegen zwei Stück Kuchen und ein Brötchen.",
+          "statement": "Auf dem Teller liegen zwei Brötchen.",
+          "answer": false
+        }
+      ],
+      "boss": {
+        "title": "An der Kuchentheke",
+        "intro": "Выберите выпечку и уточните количество.",
+        "turns": [
+          {
+            "type": "listenDialog",
+            "q": "Wie viel Kuchen möchte der Gast?",
+            "audio": [
+              {
+                "who": "woman",
+                "de": "Zwei Stück Kuchen?"
+              },
+              {
+                "who": "marco",
+                "de": "Nur ein Stück, bitte. Die zwei Brötchen sind für meine Schwester."
+              }
+            ],
+            "options": [
+              "Zwei Stück",
+              "Drei Stück",
+              "Ein Stück"
+            ],
+            "answer": 2,
+            "maxPlays": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-05-05",
+      "title": "Einen, eine oder ein?",
+      "goal": "Подберите артикль к тому, что заказываете.",
+      "newWords": [
+        "orangensaft",
+        "limonade",
+        "eis"
+      ],
+      "reviewWords": [
+        "kaffee",
+        "tee",
+        "kuchen"
+      ],
+      "teach": {
+        "title": "Einen, eine oder ein?",
+        "text": "После ich nehme или ich möchte мужской артикль ein превращается в einen. Женский eine и средний ein сохраняют форму: einen Saft, eine Limonade, ein Eis.",
+        "rows": [
+          {
+            "de": "die Limonade",
+            "ru": "лимонад",
+            "word": "limonade",
+            "ex": {
+              "de": "Ich nehme eine Limonade.",
+              "ru": "Я возьму лимонад."
+            }
+          },
+          {
+            "de": "das Eis",
+            "ru": "мороженое",
+            "word": "eis",
+            "ex": {
+              "de": "Ein Eis für mich, bitte.",
+              "ru": "Мне одно мороженое, пожалуйста."
+            }
+          },
+          {
+            "de": "der Saft → einen Saft",
+            "ru": "сок → одну порцию сока"
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Ich nehme ___ Orangensaft.",
+          "ru": "Я возьму апельсиновый сок.",
+          "options": [
+            "ein",
+            "einen",
+            "eine"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "gap",
+          "text": "Für mich ___ Limonade, bitte.",
+          "ru": "Мне лимонад, пожалуйста.",
+          "options": [
+            "eine",
+            "einen",
+            "ein"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tiles",
+          "ru": "Я хотела бы одно мороженое.",
+          "answer": "Ich möchte ein Eis.",
+          "distract": [
+            "einen"
+          ]
+        }
+      ],
+      "boss": {
+        "title": "Drei Bestellungen",
+        "intro": "Подберите артикль к тому, что заказываете.",
+        "turns": [
+          {
+            "type": "reply",
+            "who": "lena",
+            "line": "Was möchten Sie: eine Limonade oder einen Orangensaft?",
+            "lineRu": "Что вы хотите: лимонад или апельсиновый сок?",
+            "options": [
+              "Eine Limonade, bitte.",
+              "Ein Orangensaft kostet drei Euro.",
+              "Einen Orangensaft, bitte."
+            ],
+            "answer": 2,
+            "situation": "Выберите сок."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-05-06",
+      "title": "Mit Milch, ohne Zucker",
+      "goal": "Уточните, с чем хотите напиток и что в него не добавлять.",
+      "newWords": [
+        "milch",
+        "zucker",
+        "ohne"
+      ],
+      "reviewWords": [
+        "kaffee",
+        "tee"
+      ],
+      "teach": {
+        "title": "Mit Milch, ohne Zucker",
+        "text": "В кафе mit означает «с», ohne — «без». В сочетаниях mit Milch и ohne Zucker артикль обычно опускают.",
+        "rows": [
+          {
+            "de": "die Milch",
+            "ru": "молоко",
+            "word": "milch",
+            "ex": {
+              "de": "Ich trinke Kaffee mit Milch.",
+              "ru": "Я пью кофе с молоком."
+            }
+          },
+          {
+            "de": "der Zucker",
+            "ru": "сахар",
+            "word": "zucker",
+            "ex": {
+              "de": "Der Zucker ist auf dem Tisch.",
+              "ru": "Сахар на столе."
+            }
+          },
+          {
+            "de": "ohne",
+            "ru": "без",
+            "word": "ohne",
+            "ex": {
+              "de": "Für mich ohne Zucker, bitte.",
+              "ru": "Мне без сахара, пожалуйста."
+            }
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Kaffee mit Milch, aber ___ Zucker.",
+          "ru": "Кофе с молоком, но без сахара.",
+          "options": [
+            "mit",
+            "ohne",
+            "als"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "tiles",
+          "ru": "Я пью чай без сахара.",
+          "answer": "Ich trinke Tee ohne Zucker.",
+          "distract": [
+            "mit"
+          ]
+        },
+        {
+          "type": "listenDialog",
+          "q": "Wie trinkt die Frau ihren Kaffee?",
+          "audio": [
+            {
+              "who": "m",
+              "de": "Mit Milch und Zucker?"
+            },
+            {
+              "who": "lena",
+              "de": "Mit Milch, ja. Aber bitte ohne Zucker."
+            }
+          ],
+          "options": [
+            "Ohne Milch, mit Zucker",
+            "Mit Milch, ohne Zucker",
+            "Mit Milch und Zucker"
+          ],
+          "answer": 1,
+          "maxPlays": 2
+        }
+      ],
+      "boss": {
+        "title": "Genau so, bitte",
+        "intro": "Уточните, с чем хотите напиток и что в него не добавлять.",
+        "turns": [
+          {
+            "type": "reply",
+            "who": "woman",
+            "line": "Zucker zum Tee?",
+            "lineRu": "Сахар к чаю?",
+            "options": [
+              "Ja, gern.",
+              "Nein, danke. Ohne Zucker, bitte.",
+              "Die Rechnung stimmt."
+            ],
+            "answer": 1,
+            "situation": "Откажитесь вежливо."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-05-07",
+      "title": "Was kostet das?",
+      "goal": "Найдите цену в меню и поймите сумму на слух.",
+      "newWords": [
+        "kosten",
+        "euro",
+        "cent"
+      ],
+      "reviewWords": [
+        "wasser",
+        "kuchen"
+      ],
+      "teach": {
+        "title": "Was kostet das?",
+        "text": "В меню 2,50 € означает два евро и пятьдесят центов. Можно сказать zwei Euro fünfzig. Про один предмет спрашивают Was kostet …?, про несколько — Was kosten …?",
+        "rows": [
+          {
+            "de": "kosten",
+            "ru": "стоить",
+            "word": "kosten",
+            "ex": {
+              "de": "Was kostet der Kaffee?",
+              "ru": "Сколько стоит кофе?"
+            }
+          },
+          {
+            "de": "der Euro",
+            "ru": "евро",
+            "word": "euro",
+            "ex": {
+              "de": "Der Tee kostet zwei Euro.",
+              "ru": "Чай стоит два евро."
+            }
+          },
+          {
+            "de": "der Cent",
+            "ru": "цент",
+            "word": "cent",
+            "ex": {
+              "de": "Das sind fünfzig Cent.",
+              "ru": "Это пятьдесят центов."
+            }
+          },
+          {
+            "de": "zwei Euro fünfzig",
+            "ru": "два евро пятьдесят центов"
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Was ___ die zwei Brötchen?",
+          "ru": "Сколько стоят две булочки?",
+          "options": [
+            "kostet",
+            "kosten",
+            "koste"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "tf",
+          "text": "<strong>Café am Markt · Speisekarte</strong><br>Kaffee 2,50 € · Tee 2,00 € · Wasser 1,50 €<br>Orangensaft 3,00 € · Limonade 2,50 €<br>Stück Kuchen 3,50 € · Brötchen 1,00 € · Eis 2,00 €",
+          "statement": "Ein Stück Kuchen kostet drei Euro fünfzig.",
+          "answer": true
+        },
+        {
+          "type": "tiles",
+          "ru": "Сколько стоит чай?",
+          "answer": "Was kostet der Tee?",
+          "distract": [
+            "kosten"
+          ]
+        }
+      ],
+      "boss": {
+        "title": "Der Preis am Tisch",
+        "intro": "Найдите цену в меню и поймите сумму на слух.",
+        "turns": [
+          {
+            "type": "listenDialog",
+            "q": "Was kosten Kaffee und Kuchen zusammen?",
+            "audio": [
+              {
+                "who": "tom",
+                "de": "Der Kaffee kostet zwei Euro fünfzig. Und der Kuchen?"
+              },
+              {
+                "who": "woman",
+                "de": "Drei Euro fünfzig. Zusammen sind das sechs Euro."
+              }
+            ],
+            "options": [
+              "Drei Euro fünfzig",
+              "Fünf Euro",
+              "Sechs Euro"
+            ],
+            "answer": 2,
+            "maxPlays": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-05-08",
+      "title": "Noch etwas?",
+      "goal": "Добавьте позицию или вежливо закончите заказ.",
+      "newWords": [
+        "bestellen",
+        "bestellung",
+        "noch_etwas"
+      ],
+      "reviewWords": [
+        "moechten",
+        "eis"
+      ],
+      "teach": {
+        "title": "Noch etwas?",
+        "text": "На Noch etwas? можно ответить Ja, noch ein Wasser, bitte или Nein, danke. Das ist alles. В пересказе заказа ein Wasser — одна порция воды.",
+        "rows": [
+          {
+            "de": "bestellen",
+            "ru": "заказывать",
+            "word": "bestellen",
+            "ex": {
+              "de": "Wir möchten bestellen.",
+              "ru": "Мы хотим сделать заказ."
+            }
+          },
+          {
+            "de": "die Bestellung",
+            "ru": "заказ",
+            "word": "bestellung",
+            "ex": {
+              "de": "Ist das Ihre Bestellung?",
+              "ru": "Это ваш заказ?"
+            }
+          },
+          {
+            "de": "noch etwas",
+            "ru": "что-нибудь ещё",
+            "word": "noch_etwas",
+            "ex": {
+              "de": "Möchten Sie noch etwas?",
+              "ru": "Хотите что-нибудь ещё?"
+            }
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "reply",
+          "who": "m",
+          "line": "Möchten Sie noch etwas?",
+          "lineRu": "Хотите что-нибудь ещё?",
+          "options": [
+            "Ja, noch ein Wasser, bitte.",
+            "Nein, das ist alles.",
+            "Der Tisch ist frei."
+          ],
+          "answer": 0,
+          "situation": "Добавьте воду."
+        },
+        {
+          "type": "tiles",
+          "ru": "Мы хотели бы сделать заказ.",
+          "answer": "Wir möchten bestellen.",
+          "distract": [
+            "bringt"
+          ]
+        },
+        {
+          "type": "tf",
+          "text": "Bestellung für Tisch drei: zwei Tassen Tee und ein Stück Kuchen.",
+          "statement": "Die Gäste bestellen einen Kuchen und zwei Kaffee.",
+          "answer": false
+        }
+      ],
+      "boss": {
+        "title": "Ist das alles?",
+        "intro": "Добавьте позицию или вежливо закончите заказ.",
+        "turns": [
+          {
+            "type": "listenDialog",
+            "q": "Was kommt noch dazu?",
+            "audio": [
+              {
+                "who": "lena",
+                "de": "Ein Brötchen und einen Kaffee, bitte."
+              },
+              {
+                "who": "m",
+                "de": "Sonst noch etwas?"
+              },
+              {
+                "who": "lena",
+                "de": "Ja, noch ein Eis."
+              }
+            ],
+            "options": [
+              "Ein Kaffee",
+              "Ein Brötchen",
+              "Ein Eis"
+            ],
+            "answer": 2,
+            "maxPlays": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-05-09",
+      "title": "Die Rechnung, bitte",
+      "goal": "Попросите счёт короткой или полной вежливой фразой.",
+      "newWords": [
+        "rechnung",
+        "zahlen",
+        "bringen"
+      ],
+      "reviewWords": [
+        "bestellen",
+        "speisekarte"
+      ],
+      "teach": {
+        "title": "Die Rechnung, bitte",
+        "text": "Die Rechnung, bitte! — короткая просьба. В полной просьбе Können Sie mir bitte die Rechnung bringen? глагол bringen стоит в конце.",
+        "rows": [
+          {
+            "de": "die Rechnung",
+            "ru": "счёт к оплате",
+            "word": "rechnung",
+            "ex": {
+              "de": "Die Rechnung, bitte.",
+              "ru": "Счёт, пожалуйста."
+            }
+          },
+          {
+            "de": "zahlen",
+            "ru": "платить",
+            "word": "zahlen",
+            "ex": {
+              "de": "Wir möchten zahlen.",
+              "ru": "Мы хотели бы заплатить."
+            }
+          },
+          {
+            "de": "bringen",
+            "ru": "приносить",
+            "word": "bringen",
+            "ex": {
+              "de": "Können Sie mir die Rechnung bringen?",
+              "ru": "Вы можете принести мне счёт?"
+            }
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Können Sie mir die Rechnung ___?",
+          "ru": "Вы можете принести мне счёт?",
+          "options": [
+            "trinken",
+            "bringen",
+            "bestellen"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "tiles",
+          "ru": "Мы хотели бы заплатить.",
+          "answer": "Wir möchten zahlen.",
+          "distract": [
+            "zahlt"
+          ]
+        },
+        {
+          "type": "reply",
+          "who": "woman",
+          "line": "Möchten Sie noch einen Tee?",
+          "lineRu": "Хотите ещё чаю?",
+          "options": [
+            "Ja, gern.",
+            "Nein, danke. Die Rechnung, bitte.",
+            "Einen Tisch für zwei, bitte."
+          ],
+          "answer": 1,
+          "situation": "Откажитесь и попросите счёт."
+        }
+      ],
+      "boss": {
+        "title": "Der Gast möchte gehen",
+        "intro": "Попросите счёт короткой или полной вежливой фразой.",
+        "turns": [
+          {
+            "type": "listenDialog",
+            "q": "Was soll der Kellner bringen?",
+            "audio": [
+              {
+                "who": "tom",
+                "de": "Entschuldigung!"
+              },
+              {
+                "who": "m",
+                "de": "Ja, noch die Speisekarte?"
+              },
+              {
+                "who": "tom",
+                "de": "Nein, die Rechnung, bitte."
+              }
+            ],
+            "options": [
+              "Die Rechnung",
+              "Die Speisekarte",
+              "Einen Kaffee"
+            ],
+            "answer": 0,
+            "maxPlays": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-05-10",
+      "title": "Bar oder mit Karte?",
+      "goal": "Спросите, принимают ли карту, и выберите способ оплаты.",
+      "newWords": [
+        "bar",
+        "mit_karte"
+      ],
+      "reviewWords": [
+        "zahlen",
+        "rechnung"
+      ],
+      "teach": {
+        "title": "Bar oder mit Karte?",
+        "text": "В выражении mit Karte речь о банковской карте. Bar означает «наличными». Nur bar на табличке означает, что здесь принимают только наличные.",
+        "rows": [
+          {
+            "de": "bar",
+            "ru": "наличными",
+            "word": "bar",
+            "ex": {
+              "de": "Ich zahle bar.",
+              "ru": "Я плачу наличными."
+            }
+          },
+          {
+            "de": "mit Karte",
+            "ru": "картой (при оплате)",
+            "word": "mit_karte",
+            "ex": {
+              "de": "Kann ich mit Karte zahlen?",
+              "ru": "Можно заплатить картой?"
+            }
+          },
+          {
+            "de": "Hier können Sie nur bar zahlen.",
+            "ru": "Здесь можно платить только наличными."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "tf",
+          "text": "Heute nur Barzahlung. Vielen Dank!",
+          "statement": "Heute kann man hier mit Karte zahlen.",
+          "answer": false
+        },
+        {
+          "type": "gap",
+          "text": "Kann ich ___ Karte zahlen?",
+          "ru": "Можно заплатить картой?",
+          "options": [
+            "bei",
+            "ohne",
+            "mit"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "tiles",
+          "ru": "Я плачу наличными.",
+          "answer": "Ich zahle bar.",
+          "distract": [
+            "Karte"
+          ]
+        }
+      ],
+      "boss": {
+        "title": "An der Kasse",
+        "intro": "Спросите, принимают ли карту, и выберите способ оплаты.",
+        "turns": [
+          {
+            "type": "reply",
+            "who": "m",
+            "line": "Bar oder mit Karte?",
+            "lineRu": "Наличными или картой?",
+            "options": [
+              "Mit Karte, bitte.",
+              "Bar, bitte.",
+              "Getrennt, bitte."
+            ],
+            "answer": 0,
+            "situation": "У вас только банковская карта."
+          },
+          {
+            "type": "speakCard",
+            "kicker": "Sprechen · Teil 3",
+            "q": "Bestellen und zahlen",
+            "sub": "Закажите чай и булочку, попросите счёт и скажите, что платите наличными.",
+            "placeholder": "Ich möchte … / Können Sie …?",
+            "points": [
+              {
+                "label": "Getränk?",
+                "re": "\\b(?:(?:einen|den) tee|tee (?:bitte|und ein broetchen)|ich (?:moechte|nehme) (?:gerne? )?tee)\\b",
+                "reject": "\\b(?:keinen?|ohne) tee\\b|\\btee (?:moechte|nehme) ich nicht\\b",
+                "model": "Ich möchte einen Tee."
+              },
+              {
+                "label": "Gebäck?",
+                "re": "\\b(?:ein broetchen|das broetchen|broetchen bitte|ich (?:moechte|nehme) broetchen)\\b",
+                "reject": "\\b(?:kein(?:e|en)?|ohne) broetchen\\b",
+                "model": "Ein Brötchen, bitte."
+              },
+              {
+                "label": "Die Rechnung?",
+                "re": "\\b(?:(?:die|eine|unsere|meine) rechnung|rechnung bitte|zahlen bitte|bezahlen bitte)\\b",
+                "reject": "\\b(?:keine|ohne) rechnung\\b|\\bnicht (?:be)?zahlen\\b",
+                "model": "Die Rechnung, bitte."
+              },
+              {
+                "label": "Zahlungsart?",
+                "re": "\\b(?:(?:in )?bar bitte|(?:zahle|bezahle|zahlen|bezahlen|gern|gerne) (?:ich )?(?:in )?bar|bar (?:zahlen|bezahlen))\\b",
+                "reject": "\\b(?:nicht|nie) (?:in )?bar\\b",
+                "model": "Ich zahle bar."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-05-11",
+      "title": "Zusammen oder getrennt?",
+      "goal": "Разделите счёт и поймите фразу гостя про сдачу.",
+      "newWords": [
+        "getrennt",
+        "stimmt_so"
+      ],
+      "reviewWords": [
+        "zahlen",
+        "rechnung"
+      ],
+      "teach": {
+        "title": "Zusammen oder getrennt?",
+        "text": "Zusammen oder getrennt? — один счёт на всех или отдельные счета. Если платите наличными и хотите оставить сдачу, скажите Stimmt so!",
+        "rows": [
+          {
+            "de": "getrennt",
+            "ru": "раздельно",
+            "word": "getrennt",
+            "ex": {
+              "de": "Wir zahlen getrennt.",
+              "ru": "Мы заплатим по отдельности."
+            }
+          },
+          {
+            "de": "Stimmt so!",
+            "ru": "сдачи не надо",
+            "word": "stimmt_so",
+            "ex": {
+              "de": "Vier Euro. Stimmt so!",
+              "ru": "Четыре евро. Сдачи не надо!"
+            }
+          },
+          {
+            "de": "Zusammen oder getrennt?",
+            "ru": "Вместе или по отдельности?"
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Jeder zahlt für sich. Wir zahlen ___.",
+          "ru": "Каждый платит за себя. Мы платим раздельно.",
+          "options": [
+            "zusammen",
+            "getrennt",
+            "morgen"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "tf",
+          "text": "Lena zahlt für beide Gäste. Sie bekommt eine Rechnung.",
+          "statement": "Lena und ihr Gast zahlen zusammen.",
+          "answer": true
+        },
+        {
+          "type": "listenDialog",
+          "q": "Was meint der Gast?",
+          "audio": [
+            {
+              "who": "woman",
+              "de": "Drei Euro fünfzig, bitte."
+            },
+            {
+              "who": "tom",
+              "de": "Hier sind vier Euro. Stimmt so!"
+            }
+          ],
+          "options": [
+            "Er möchte fünfzig Cent zurück.",
+            "Er lässt fünfzig Cent Trinkgeld.",
+            "Er möchte eine zweite Rechnung."
+          ],
+          "answer": 1,
+          "maxPlays": 2
+        }
+      ],
+      "boss": {
+        "title": "Zwei Gäste zahlen",
+        "intro": "Разделите счёт и поймите фразу гостя про сдачу.",
+        "turns": [
+          {
+            "type": "reply",
+            "who": "m",
+            "line": "Zahlen Sie zusammen oder getrennt?",
+            "lineRu": "Вы платите вместе или по отдельности?",
+            "options": [
+              "Getrennt, bitte.",
+              "Ich nehme noch einen Tee.",
+              "Zusammen, bitte. Ich zahle für uns beide."
+            ],
+            "answer": 2,
+            "situation": "Предложите оплатить за двоих."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-05-12",
+      "title": "Einmal bedienen, einmal bestellen",
+      "goal": "Примите заказ на слух, затем сами сделайте заказ и оплатите его.",
+      "newWords": [],
+      "reviewWords": [
+        "bestellen",
+        "zahlen",
+        "rechnung",
+        "milch",
+        "tee"
+      ],
+      "teach": {
+        "title": "Einmal bedienen, einmal bestellen",
+        "text": "Сначала вы принимаете заказ. Затем поменяйтесь ролями: выберите напиток и еду, попросите счёт и скажите, как хотите платить.",
+        "rows": [
+          {
+            "de": "Wer bekommt was?",
+            "ru": "Кому что подать?"
+          },
+          {
+            "de": "Ich möchte zahlen.",
+            "ru": "Я хотел бы заплатить."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "listenDialog",
+          "q": "Was trinkt der Gast?",
+          "audio": [
+            {
+              "who": "woman",
+              "de": "Einen Kaffee mit Milch?"
+            },
+            {
+              "who": "marco",
+              "de": "Heute lieber einen Tee ohne Zucker."
+            }
+          ],
+          "options": [
+            "Kaffee mit Milch",
+            "Tee ohne Zucker",
+            "Tee mit Zucker"
+          ],
+          "answer": 1,
+          "maxPlays": 2
+        },
+        {
+          "type": "tf",
+          "text": "<strong>Café am Markt · Speisekarte</strong><br>Kaffee 2,50 € · Tee 2,00 € · Wasser 1,50 €<br>Orangensaft 3,00 € · Limonade 2,50 €<br>Stück Kuchen 3,50 € · Brötchen 1,00 € · Eis 2,00 €",
+          "statement": "Ein Tee und ein Brötchen kosten zusammen drei Euro.",
+          "answer": true
+        },
+        {
+          "type": "form",
+          "formTitle": "Bestellzettel",
+          "task": "Послушайте заказ и заполните три поля для официанта.",
+          "intro": "Tisch am Fenster",
+          "audio": [
+            {
+              "who": "m",
+              "de": "Was darf ich Ihnen bringen?"
+            },
+            {
+              "who": "lena",
+              "de": "Ein Wasser und zwei Stück Kuchen, bitte."
+            }
+          ],
+          "fields": [
+            {
+              "label": "Getränk",
+              "accept": [
+                "Wasser",
+                "ein Wasser"
+              ],
+              "format": "exact"
+            },
+            {
+              "label": "Gebäck",
+              "accept": [
+                "Kuchen",
+                "Stück Kuchen",
+                "ein Stück Kuchen"
+              ],
+              "format": "exact"
+            },
+            {
+              "label": "Anzahl der Kuchenstücke",
+              "accept": [
+                "2",
+                "zwei"
+              ],
+              "format": "exact"
+            }
+          ]
+        }
+      ],
+      "boss": {
+        "title": "Bei Lena im Café",
+        "intro": "Лена вас обслуживает. Закажите чай и пирог, узнайте цену, попросите счёт и расплатитесь.",
+        "comic": {
+          "art": "cafe"
+        },
+        "turns": [
+          {
+            "type": "comic",
+            "mode": "tiles",
+            "who": "lena",
+            "cap": "Закажите чай.",
+            "line": "Guten Tag! Was möchten Sie trinken?",
+            "lineRu": "Добрый день! Что будете пить?",
+            "reply": "Einen Tee, bitte.",
+            "replyRu": "Один чай, пожалуйста.",
+            "distract": [
+              "ein",
+              "eine"
+            ],
+            "after": {
+              "de": "Gern. Und möchten Sie etwas essen?",
+              "ru": "Конечно. А перекусить хотите?"
+            }
+          },
+          {
+            "type": "comic",
+            "mode": "pick",
+            "who": "lena",
+            "cap": "Узнайте цену куска пирога.",
+            "line": "Unser Kuchen ist frisch.",
+            "lineRu": "Наш пирог свежий.",
+            "reply": "Was kostet ein Stück Kuchen?",
+            "replyRu": "Сколько стоит кусок пирога?",
+            "options": [
+              "Möchten Sie noch etwas?",
+              "Was kostet ein Stück Kuchen?",
+              "Kann ich mit Karte zahlen?"
+            ],
+            "answer": 1,
+            "after": {
+              "de": "Drei Euro fünfzig.",
+              "ru": "Три евро пятьдесят центов."
+            }
+          },
+          {
+            "type": "comic",
+            "mode": "listen",
+            "who": "lena",
+            "cap": "Послушайте официантку и закажите один кусок.",
+            "line": "Möchten Sie ein Stück?",
+            "lineRu": "Хотите один кусок?",
+            "reply": "Ja, ein Stück, bitte.",
+            "replyRu": "Да, один кусок, пожалуйста.",
+            "options": [
+              "Nein, nur den Tee.",
+              "Ja, zwei Stück, bitte.",
+              "Ja, ein Stück, bitte."
+            ],
+            "answer": 2,
+            "after": {
+              "de": "Hier sind Ihr Tee und Ihr Kuchen.",
+              "ru": "Вот ваш чай и ваш пирог."
+            }
+          },
+          {
+            "type": "comic",
+            "mode": "type",
+            "who": "lena",
+            "cap": "Вы поели. Попросите счёт.",
+            "line": "Darf es noch etwas sein?",
+            "lineRu": "Вам ещё что-нибудь?",
+            "reply": "Die Rechnung, bitte.",
+            "replyRu": "Счёт, пожалуйста.",
+            "accept": [
+              "Die Rechnung, bitte.",
+              "Bitte die Rechnung.",
+              "Können Sie mir bitte die Rechnung bringen?",
+              "Können Sie mir die Rechnung bringen?",
+              "Bringen Sie mir bitte die Rechnung.",
+              "Ich möchte zahlen.",
+              "Wir möchten zahlen.",
+              "Zahlen, bitte.",
+              "Ich möchte bezahlen.",
+              "Wir möchten bezahlen.",
+              "Nein, danke. Die Rechnung, bitte."
+            ],
+            "after": {
+              "de": "Ein Tee und ein Stück Kuchen. Das macht fünf Euro fünfzig.",
+              "ru": "Чай и кусок пирога. С вас пять евро пятьдесят центов."
+            }
+          },
+          {
+            "type": "comic",
+            "mode": "pick",
+            "who": "lena",
+            "cap": "Расплатитесь картой.",
+            "line": "Zahlen Sie bar oder mit Karte?",
+            "lineRu": "Вы заплатите наличными или картой?",
+            "reply": "Mit Karte, bitte.",
+            "replyRu": "Картой, пожалуйста.",
+            "options": [
+              "Bar, bitte.",
+              "Mit Karte, bitte.",
+              "Ein Wasser, bitte."
+            ],
+            "answer": 1,
+            "after": {
+              "de": "Vielen Dank für Ihren Besuch!",
+              "ru": "Спасибо, что зашли!"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "story": {
+    "title": "Zwei Löffel, bitte!",
+    "art": "cafe",
+    "newWords": [
+      "Löffel",
+      "teilen",
+      "beide"
+    ],
+    "glossary": {
+      "Löffel": "ложка",
+      "teilen": "делить, делиться",
+      "beide": "оба, обе",
+      "Teller": "тарелка"
+    },
+    "sentences": [
+      {
+        "who": "lena",
+        "de": "Der Tisch am Fenster ist frei. Komm, Marco!",
+        "ru": "Стол у окна свободен. Идём, Марко!"
+      },
+      {
+        "who": "lena",
+        "de": "Für mich einen Kaffee mit Milch, bitte.",
+        "ru": "Мне кофе с молоком, пожалуйста."
+      },
+      {
+        "who": "marco",
+        "de": "Ich nehme einen Tee und ein Stück Kuchen.",
+        "ru": "Я возьму чай и кусок пирога."
+      },
+      {
+        "who": "woman",
+        "de": "Hier sind die Getränke. Und hier ist der Kuchen.",
+        "ru": "Вот ваши напитки. А вот пирог."
+      },
+      {
+        "who": "marco",
+        "de": "Können Sie uns bitte zwei Löffel bringen?",
+        "ru": "Принесите нам, пожалуйста, две ложки."
+      },
+      {
+        "who": "woman",
+        "de": "Zwei Löffel für einen Teller?",
+        "ru": "Две ложки на одну тарелку?"
+      },
+      {
+        "who": "lena",
+        "de": "Ja! Wir teilen den Kuchen. Wir mögen beide Schokolade.",
+        "ru": "Да! Мы поделим пирог. Мы оба любим шоколад."
+      },
+      {
+        "who": "woman",
+        "de": "Gern. Das macht zusammen acht Euro.",
+        "ru": "Конечно. С вас восемь евро за всё."
+      }
+    ],
+    "questions": [
+      {
+        "type": "tf",
+        "text": "",
+        "statement": "Lena bestellt Tee ohne Milch.",
+        "answer": false
+      },
+      {
+        "type": "tf",
+        "text": "",
+        "statement": "Marco und Lena teilen ein Stück Kuchen.",
+        "answer": true
+      },
+      {
+        "type": "tf",
+        "text": "",
+        "statement": "Beide zusammen zahlen acht Euro.",
+        "answer": true
+      }
+    ],
+    "teaser": "Теперь вы сами примете заказ и поговорите с официантом."
+  },
+  "test": {
+    "title": "Zu Gast im Café am Markt",
+    "goal": "Поймите заказ гостей, сверьтесь с меню и поговорите с официантом.",
+    "parts": [
+      {
+        "id": "hoeren",
+        "badge": "Hören · Teil 1",
+        "title": "Аудирование",
+        "max": 25,
+        "intro": "Послушайте три разговора. В каждом обратите внимание на уточнение одного из собеседников.",
+        "items": [
+          {
+            "type": "listenDialog",
+            "q": "Welches Getränk bestellt die Frau?",
+            "audio": [
+              {
+                "who": "m",
+                "de": "Für Sie auch einen Orangensaft?"
+              },
+              {
+                "who": "woman",
+                "de": "Nein, der Saft ist für meinen Bruder. Für mich eine Limonade, bitte."
+              }
+            ],
+            "options": [
+              "Einen Orangensaft",
+              "Eine Limonade",
+              "Einen Tee"
+            ],
+            "answer": 1,
+            "maxPlays": 2
+          },
+          {
+            "type": "listenDialog",
+            "q": "Was kostet das Wasser?",
+            "audio": [
+              {
+                "who": "marco",
+                "de": "Kostet das Wasser zwei Euro fünfzig?"
+              },
+              {
+                "who": "woman",
+                "de": "Nein. Ein Euro fünfzig für das Wasser. Zwei Euro fünfzig kostet der Kaffee."
+              }
+            ],
+            "options": [
+              "Zwei Euro fünfzig",
+              "Ein Euro",
+              "Ein Euro fünfzig"
+            ],
+            "answer": 2,
+            "maxPlays": 2
+          },
+          {
+            "type": "listenDialog",
+            "q": "Wie zahlen die Gäste?",
+            "audio": [
+              {
+                "who": "m",
+                "de": "Eine Rechnung für beide?"
+              },
+              {
+                "who": "lena",
+                "de": "Nein, wir zahlen getrennt. Ich zahle bar, und mein Bruder zahlt mit Karte."
+              }
+            ],
+            "options": [
+              "Getrennt",
+              "Zusammen bar",
+              "Zusammen mit Karte"
+            ],
+            "answer": 0,
+            "maxPlays": 2
+          }
+        ]
+      },
+      {
+        "id": "lesen",
+        "badge": "Lesen",
+        "title": "Чтение",
+        "max": 25,
+        "intro": "Сверьтесь с меню и табличкой у кассы.",
+        "items": [
+          {
+            "type": "tf",
+            "text": "<strong>Café am Markt · Speisekarte</strong><br>Kaffee 2,50 € · Tee 2,00 € · Wasser 1,50 €<br>Orangensaft 3,00 € · Limonade 2,50 €<br>Stück Kuchen 3,50 € · Brötchen 1,00 € · Eis 2,00 €",
+            "statement": "Ein Orangensaft und ein Brötchen kosten zusammen vier Euro.",
+            "answer": true
+          },
+          {
+            "type": "tf",
+            "text": "<strong>Heute an der Kasse</strong><br>Das Kartengerät ist kaputt. Bitte zahlen Sie heute bar.",
+            "statement": "Heute können die Gäste mit Karte zahlen.",
+            "answer": false
+          }
+        ]
+      },
+      {
+        "id": "schreiben",
+        "badge": "Schreiben · Teil 1",
+        "title": "Письмо",
+        "max": 25,
+        "intro": "Перенесите заказ в пять полей бланка.",
+        "items": [
+          {
+            "type": "form",
+            "formTitle": "Bestellung · Café am Markt",
+            "task": "Прочитайте сообщение и заполните бланк заказа.",
+            "intro": "Hallo! Ich sitze an Tisch sechs und möchte einen Kaffee mit Milch und ein Brötchen. Ich zahle bar. Vielen Dank!",
+            "fields": [
+              {
+                "label": "Tischnummer",
+                "accept": [
+                  "6",
+                  "sechs"
+                ],
+                "format": "exact"
+              },
+              {
+                "label": "Getränk",
+                "accept": [
+                  "Kaffee",
+                  "einen Kaffee",
+                  "ein Kaffee"
+                ],
+                "format": "exact"
+              },
+              {
+                "label": "Zusatz im Getränk",
+                "accept": [
+                  "Milch",
+                  "mit Milch"
+                ],
+                "format": "exact"
+              },
+              {
+                "label": "Gebäck",
+                "accept": [
+                  "Brötchen",
+                  "ein Brötchen"
+                ],
+                "format": "exact"
+              },
+              {
+                "label": "Zahlungsart",
+                "accept": [
+                  "bar",
+                  "Barzahlung",
+                  "Bargeld",
+                  "in bar",
+                  "mit Bargeld"
+                ],
+                "format": "exact"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sprechen",
+        "badge": "Sprechen · Teil 3",
+        "title": "Говорение",
+        "max": 25,
+        "intro": "Отреагируйте на просьбу другого гостя. Затем обратитесь к официанту.",
+        "items": [
+          {
+            "type": "reply",
+            "who": "tom",
+            "line": "Können Sie mir bitte den Zucker geben?",
+            "lineRu": "Вы можете передать мне сахар?",
+            "options": [
+              "Ja, hier bitte.",
+              "Ein Wasser, bitte.",
+              "Mit Karte, bitte."
+            ],
+            "answer": 0
+          },
+          {
+            "type": "speakCard",
+            "kicker": "Sprechen · Teil 3",
+            "q": "Вы за столиком у окна",
+            "sub": "Закажите кофе с молоком. Спросите цену куска пирога, попросите счёт и скажите, что платите картой.",
+            "placeholder": "Ich möchte … / Können Sie …?",
+            "points": [
+              {
+                "label": "Getränk?",
+                "re": "\\bkaffee (?:bitte )?mit (?:etwas )?milch\\b",
+                "reject": "\\b(?:keinen?|ohne) kaffee\\b|\\b(?:ohne|keine) milch\\b",
+                "model": "Einen Kaffee mit Milch, bitte."
+              },
+              {
+                "label": "Preis?",
+                "re": "\\b(?:was kostet|wie (?:viel kostet|teuer ist)) (?:hier )?(?:(?:ein|das|dieses) stueck |der |dieser )?kuchen\\b",
+                "model": "Was kostet ein Stück Kuchen?"
+              },
+              {
+                "label": "Die Rechnung?",
+                "re": "\\b(?:(?:die|eine|unsere|meine) rechnung|rechnung bitte|zahlen bitte|bezahlen bitte)\\b",
+                "reject": "\\b(?:keine|ohne) rechnung\\b|\\bnicht (?:be)?zahlen\\b",
+                "model": "Die Rechnung, bitte."
+              },
+              {
+                "label": "Zahlungsart?",
+                "re": "\\b(?:mit (?:der |meiner |einer )?(?:bank|kredit|ec )?karte|per (?:kredit|bank)?karte)\\b",
+                "reject": "\\b(?:nicht|nie) (?:mit|per) (?:der |meiner |einer )?(?:kredit|bank|ec )?karte\\b",
+                "model": "Ich zahle mit Karte."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

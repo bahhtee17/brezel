@@ -9,7 +9,7 @@
         { "id": "a1-02", "n": 2, "title": "Буквы и числа", "subtitle": "Алфавит, телефон, возраст", "file": "a1/02-zahlen.json", "ready": true },
         { "id": "a1-03", "n": 3, "title": "Семья", "subtitle": "Mein und dein", "file": "a1/03-familie.json", "ready": true },
         { "id": "a1-04", "n": 4, "title": "Профессии", "subtitle": "der, die, das", "file": "a1/04-berufe.json", "ready": true },
-        { "id": "a1-05", "n": 5, "title": "В кафе", "subtitle": "Ich möchte …", "ready": false },
+        { "id": "a1-05", "n": 5, "title": "В кафе", "subtitle": "Ich möchte …", "file": "a1/05-cafe.json", "ready": true },
         { "id": "a1-06", "n": 6, "title": "Покупки", "subtitle": "Продукты и цены", "ready": false },
         { "id": "a1-07", "n": 7, "title": "Мой день", "subtitle": "Время и распорядок", "ready": false },
         { "id": "a1-08", "n": 8, "title": "Встречи и запись", "subtitle": "Даты, автоответчик", "ready": false },

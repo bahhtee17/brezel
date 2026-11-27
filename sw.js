@@ -1,6 +1,6 @@
 import { appRoot, assetKey, mediaCache } from './js/packs.js';
 
-const VERSION = 'brezel-shell:' + appRoot.pathname + ':19';
+const VERSION = 'brezel-shell:' + appRoot.pathname + ':21';
 const SHELL = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
   ...['main','ui','store','srs','speech','content','art','img','mascot','exercises','comic','intro',

@@ -655,7 +655,19 @@ function mountPickInto(opts, answer, host, api) {
   };
 }
 
-// ---------- Рассказ о себе по карточке (Sprechen, Teil 1) ----------
+// ---------- Устный ответ по карточке (Sprechen) ----------
+export function matchSpeakingPoints(points, text) {
+  const full = norm(text);
+  const sentences = text.split(/[.!?;\n]+/).map(norm);
+  return points.map(point => {
+    const match = new RegExp(point.re, 'i');
+    if (!point.reject) return match.test(full);
+    // Отрицание относится к своей реплике. Ученик может исправиться в следующей.
+    const reject = new RegExp(point.reject, 'i');
+    return sentences.some(s => match.test(s) && !reject.test(s));
+  });
+}
+
 function mountSpeakCard(ex, host, api) {
   host.append(kicker(ex.kicker || 'Sprechen, Teil 1'));
   host.append(title(esc(ex.q || tx('Расскажите о себе'))));
@@ -664,13 +676,9 @@ function mountSpeakCard(ex, host, api) {
   host.append(h('div', { class: 'speak-card' }, chips));
   const area = h('textarea', { class: 'field', lang: 'de', spellcheck: 'false', placeholder: ex.placeholder || 'Ich heiße … Ich komme aus … Ich wohne in … Ich spreche …' });
   const evaluate = text => {
-    let n = 0;
-    ex.points.forEach((p, i) => {
-      const ok = new RegExp(p.re, 'i').test(norm(text));
-      chips[i].classList.toggle('is-done', ok);
-      if (ok) n++;
-    });
-    return n;
+    const matches = matchSpeakingPoints(ex.points, text);
+    matches.forEach((ok, i) => chips[i].classList.toggle('is-done', ok));
+    return matches.filter(Boolean).length;
   };
   area.addEventListener('input', () => { evaluate(area.value); api.ready(area.value.trim().length > 3); });
   if (!speakingOff()) {

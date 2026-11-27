@@ -10,12 +10,21 @@ globalThis.localStorage = {
 };
 globalThis.document = { documentElement: {} };
 globalThis.window = {};
-const { formFieldCorrect } = await import('../js/exercises.js');
+const { formFieldCorrect, matchSpeakingPoints } = await import('../js/exercises.js');
 const { get, addXP, today, completeLesson, reset } = await import('../js/store.js');
 const { snapshot, syncNow, syncStatus } = await import('../js/sync.js');
 const topic = JSON.parse(await readFile(new URL('../content/a1/02-zahlen.json', import.meta.url)));
 const fields = topic.test.parts.find(p => p.id === 'schreiben').items[0].fields;
 const correct = (label, text) => formFieldCorrect(fields.find(f => f.label === label), text);
+
+test('the café exam scores requests, negation and a later correction separately', async () => {
+  const cafe = JSON.parse(await readFile(new URL('../content/a1/05-cafe.json', import.meta.url)));
+  const card = cafe.test.parts.find(p => p.id === 'sprechen').items.find(ex => ex.type === 'speakCard');
+  const matches = text => matchSpeakingPoints(card.points, text);
+  assert.deepEqual(matches('Einen Kaffee mit Milch. Was kostet ein Stück Kuchen? Die Rechnung, bitte. Ich zahle mit Karte.'), [true, true, true, true]);
+  assert.deepEqual(matches('Keinen Kaffee mit Milch. Was kostet ein Stück Kuchen? Keine Rechnung, bitte. Ich zahle nicht mit Karte.'), [false, true, false, false]);
+  assert.deepEqual(matches('Ich zahle nicht mit Karte. Entschuldigung! Ich zahle doch mit Karte.'), [false, false, false, true]);
+});
 
 test('the exam accepts formatting but requires the exact phone, age, postcode and house number', () => {
   assert.equal(correct('Alter', '23'), true);
