@@ -1,0 +1,1542 @@
+{
+  "id": "a1-04",
+  "title": "Профессии",
+  "words": [
+    {"id":"beruf","de":"Beruf","art":"der","plural":"Berufe","ru":"профессия","kind":"noun","ex":{"de":"Was bist du von Beruf?","ru":"Кто ты по профессии?"}},
+    {"id":"arbeiten","de":"arbeiten","ru":"работать","kind":"verb","ex":{"de":"Wo arbeiten Sie?","ru":"Где Вы работаете?"}},
+    {"id":"beruflich","de":"beruflich","ru":"по работе; в профессиональном плане","kind":"adv","ex":{"de":"Was machst du beruflich?","ru":"Кем ты работаешь?"}},
+    {"id":"lehrer","de":"Lehrer","art":"der","plural":"Lehrer","ru":"учитель","kind":"noun","ex":{"de":"Mein Vater ist Lehrer.","ru":"Мой папа — учитель."}},
+    {"id":"schule","de":"Schule","art":"die","plural":"Schulen","ru":"школа","kind":"noun","ex":{"de":"Die Schule ist in Berlin.","ru":"Школа находится в Берлине."}},
+    {"id":"unterrichten","de":"unterrichten","ru":"преподавать","kind":"verb","ex":{"de":"Ich unterrichte Deutsch.","ru":"Я преподаю немецкий."}},
+    {"id":"arzt","de":"Arzt","art":"der","plural":"Ärzte","ru":"врач (мужчина)","kind":"noun","ex":{"de":"Mein Bruder ist Arzt.","ru":"Мой брат — врач."}},
+    {"id":"aerztin","de":"Ärztin","art":"die","plural":"Ärztinnen","ru":"врач (женщина)","img":"job-doctor","kind":"noun","ex":{"de":"Meine Schwester ist Ärztin.","ru":"Моя сестра — врач."}},
+    {"id":"praxis","de":"Praxis","art":"die","plural":"Praxen","ru":"врачебный кабинет; частная практика","kind":"noun","ex":{"de":"Sie arbeitet in einer Praxis.","ru":"Она работает в частной практике."}},
+    {"id":"krankenhaus","de":"Krankenhaus","art":"das","plural":"Krankenhäuser","ru":"больница","kind":"noun","ex":{"de":"Er arbeitet im Krankenhaus.","ru":"Он работает в больнице."}},
+    {"id":"baecker","de":"Bäcker","art":"der","plural":"Bäcker","ru":"пекарь","img":"job-baker","kind":"noun","ex":{"de":"Der Bäcker backt Brot.","ru":"Пекарь печёт хлеб."}},
+    {"id":"baeckerin","de":"Bäckerin","art":"die","plural":"Bäckerinnen","ru":"пекарь (женщина)","kind":"noun","ex":{"de":"Meine Mutter ist Bäckerin.","ru":"Моя мама — пекарь."}},
+    {"id":"baeckerei","de":"Bäckerei","art":"die","plural":"Bäckereien","ru":"пекарня","kind":"noun","ex":{"de":"Ich arbeite in einer Bäckerei.","ru":"Я работаю в пекарне."}},
+    {"id":"backen","de":"backen","ru":"выпекать","kind":"verb","ex":{"de":"Wir backen Brot.","ru":"Мы печём хлеб."}},
+    {"id":"koch","de":"Koch","art":"der","plural":"Köche","ru":"повар","img":"job-cook","kind":"noun","ex":{"de":"Mein Bruder ist Koch.","ru":"Мой брат — повар."}},
+    {"id":"koechin","de":"Köchin","art":"die","plural":"Köchinnen","ru":"повар (женщина)","kind":"noun","ex":{"de":"Ich bin Köchin.","ru":"Я повар."}},
+    {"id":"restaurant","de":"Restaurant","art":"das","plural":"Restaurants","ru":"ресторан","kind":"noun","ex":{"de":"Ich arbeite im Restaurant.","ru":"Я работаю в ресторане."}},
+    {"id":"kochen","de":"kochen","ru":"готовить еду","kind":"verb","ex":{"de":"Heute kochen wir Suppe.","ru":"Сегодня мы готовим суп."}},
+    {"id":"mechaniker","de":"Mechaniker","art":"der","plural":"Mechaniker","ru":"механик","kind":"noun","ex":{"de":"Mein Vater ist Mechaniker.","ru":"Мой папа — механик."}},
+    {"id":"mechanikerin","de":"Mechanikerin","art":"die","plural":"Mechanikerinnen","ru":"механик (женщина)","img":"job-mechanic","kind":"noun","ex":{"de":"Ich bin Mechanikerin.","ru":"Я работаю механиком."}},
+    {"id":"werkstatt","de":"Werkstatt","art":"die","plural":"Werkstätten","ru":"мастерская","kind":"noun","ex":{"de":"Die Werkstatt ist in Bonn.","ru":"Мастерская находится в Бонне."}},
+    {"id":"reparieren","de":"reparieren","ru":"ремонтировать","kind":"verb","ex":{"de":"Wir reparieren Autos.","ru":"Мы ремонтируем машины."}},
+    {"id":"buero","de":"Büro","art":"das","plural":"Büros","ru":"офис","kind":"noun","ex":{"de":"Das Büro ist in Berlin.","ru":"Офис находится в Берлине."}},
+    {"id":"hotel","de":"Hotel","art":"das","plural":"Hotels","ru":"отель","kind":"noun","ex":{"de":"Das Hotel hat zehn Zimmer.","ru":"В отеле десять номеров."}},
+    {"id":"kollege","de":"Kollege","art":"der","plural":"Kollegen","ru":"коллега (мужчина)","kind":"noun","ex":{"de":"Das ist ein Kollege von mir.","ru":"Это мой коллега."}},
+    {"id":"kollegin","de":"Kollegin","art":"die","plural":"Kolleginnen","ru":"коллега (женщина)","kind":"noun","ex":{"de":"Das ist meine Kollegin.","ru":"Это моя коллега."}},
+    {"id":"verkaeufer","de":"Verkäufer","art":"der","plural":"Verkäufer","ru":"продавец","kind":"noun","ex":{"de":"Zwei Verkäufer arbeiten hier.","ru":"Здесь работают два продавца."}},
+    {"id":"verkaeuferin","de":"Verkäuferin","art":"die","plural":"Verkäuferinnen","ru":"продавщица","kind":"noun","ex":{"de":"Drei Verkäuferinnen arbeiten heute.","ru":"Сегодня работают три продавщицы."}},
+    {"id":"geschaeft","de":"Geschäft","art":"das","plural":"Geschäfte","ru":"магазин","kind":"noun","ex":{"de":"Das Geschäft ist klein.","ru":"Магазин маленький."}},
+    {"id":"firma","de":"Firma","art":"die","plural":"Firmen","ru":"фирма, компания","kind":"noun","ex":{"de":"Ich arbeite bei der Firma Nord.","ru":"Я работаю в компании «Норд»."}},
+    {"id":"arbeitsplatz","de":"Arbeitsplatz","art":"der","plural":"Arbeitsplätze","ru":"рабочее место","kind":"noun","ex":{"de":"Mein Arbeitsplatz ist im Büro.","ru":"Моё рабочее место в офисе."}}
+  ],
+  "lessons": [
+    {
+      "id": "a1-04-01",
+      "title": "Was machst du beruflich?",
+      "goal": "Спросите о профессии на «ты» и на «Вы» и ответьте за себя.",
+      "newWords": [
+        "beruf",
+        "arbeiten",
+        "beruflich"
+      ],
+      "teach": {
+        "title": "Was machst du beruflich?",
+        "text": "Was bist du von Beruf? и Was machen Sie beruflich? спрашивают о профессии. После Ich bin или Ich arbeite als название профессии обычно стоит без артикля.",
+        "rows": [
+          {
+            "de": "der Beruf",
+            "ru": "профессия",
+            "word": "beruf",
+            "ex": {
+              "de": "Was bist du von Beruf?",
+              "ru": "Кто ты по профессии?"
+            }
+          },
+          {
+            "de": "arbeiten",
+            "ru": "работать",
+            "word": "arbeiten",
+            "ex": {
+              "de": "Wo arbeiten Sie?",
+              "ru": "Где Вы работаете?"
+            }
+          },
+          {
+            "de": "beruflich",
+            "ru": "по работе; в профессиональном плане",
+            "word": "beruflich",
+            "ex": {
+              "de": "Was machst du beruflich?",
+              "ru": "Кем ты работаешь?"
+            }
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Was ___ du von Beruf?",
+          "ru": "Кто ты по профессии?",
+          "options": [
+            "bist",
+            "ist",
+            "sind"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "reply",
+          "who": "wagner",
+          "line": "Was machen Sie beruflich?",
+          "lineRu": "Кем Вы работаете?",
+          "options": [
+            "Ich bin Lehrerin.",
+            "Ich komme aus Bonn.",
+            "Ich bin zwanzig Jahre alt."
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tiles",
+          "answer": "Ich arbeite als Lehrerin.",
+          "alts": ["Als Lehrerin arbeite ich.", "Ich bin Lehrerin."],
+          "ru": "Я работаю учительницей.",
+          "distract": [
+            "bin"
+          ]
+        }
+      ],
+      "boss": {
+        "title": "Am Infostand",
+        "intro": "Спросите о профессии на «ты» и на «Вы» и ответьте за себя.",
+        "turns": [
+          {
+            "type": "listenDialog",
+            "kicker": "Gespräch im Kurs",
+            "q": "Was fragt Tom?",
+            "audio": [
+              {
+                "who": "tom",
+                "de": "Was machst du beruflich?"
+              },
+              {
+                "who": "lena",
+                "de": "Ich bin Lehrerin."
+              }
+            ],
+            "options": [
+              "Nach dem Beruf",
+              "Nach dem Alter",
+              "Nach dem Namen"
+            ],
+            "answer": 0,
+            "maxPlays": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-04-02",
+      "title": "Wer unterrichtet Deutsch?",
+      "goal": "Представьте учителя и скажите, что он преподаёт.",
+      "newWords": [
+        "lehrer",
+        "schule",
+        "unterrichten"
+      ],
+      "reviewWords": [
+        "lehrerin"
+      ],
+      "teach": {
+        "title": "Wer unterrichtet Deutsch?",
+        "text": "В словаре учите der Lehrer вместе с артиклем. В представлении достаточно Mein Vater ist Lehrer. Женская форма — die Lehrerin.",
+        "rows": [
+          {
+            "de": "der Lehrer",
+            "ru": "учитель",
+            "word": "lehrer",
+            "ex": {
+              "de": "Mein Vater ist Lehrer.",
+              "ru": "Мой папа — учитель."
+            }
+          },
+          {
+            "de": "die Schule",
+            "ru": "школа",
+            "word": "schule",
+            "ex": {
+              "de": "Die Schule ist in Berlin.",
+              "ru": "Школа находится в Берлине."
+            }
+          },
+          {
+            "de": "unterrichten",
+            "ru": "преподавать",
+            "word": "unterrichten",
+            "ex": {
+              "de": "Ich unterrichte Deutsch.",
+              "ru": "Я преподаю немецкий."
+            }
+          },
+          {
+            "de": "die Lehrerin",
+            "ru": "учительница",
+            "img": "teacher"
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Frau Wagner ___ Deutsch.",
+          "ru": "Фрау Вагнер преподаёт немецкий.",
+          "options": [
+            "unterrichtet",
+            "unterrichte",
+            "unterrichten"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tiles",
+          "answer": "Mein Vater ist Lehrer.",
+          "ru": "Мой папа — учитель.",
+          "distract": [
+            "eine"
+          ]
+        },
+        {
+          "type": "listenDialog",
+          "kicker": "Im Kurs",
+          "q": "Was unterrichtet Herr Klein?",
+          "audio": [
+            {
+              "who": "woman",
+              "de": "Sind Sie Lehrer?"
+            },
+            {
+              "who": "m",
+              "de": "Ja. Ich unterrichte Deutsch, mein Kollege Englisch."
+            }
+          ],
+          "options": [
+            "Deutsch",
+            "Englisch",
+            "Italienisch"
+          ],
+          "answer": 0,
+          "maxPlays": 2
+        }
+      ],
+      "boss": {
+        "title": "Im Lehrerzimmer",
+        "intro": "Представьте учителя и скажите, что он преподаёт.",
+        "turns": [
+          {
+            "type": "reply",
+            "who": "tom",
+            "line": "Wo unterrichtet deine Mutter?",
+            "lineRu": "Где преподаёт твоя мама?",
+            "options": [
+              "An einer Schule in Bonn.",
+              "Sie heißt Anna.",
+              "Mein Vater ist Koch."
+            ],
+            "answer": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-04-03",
+      "title": "In der Praxis",
+      "goal": "Различайте профессию врача и место его работы.",
+      "newWords": [
+        "arzt",
+        "aerztin",
+        "praxis",
+        "krankenhaus"
+      ],
+      "teach": {
+        "title": "In der Praxis",
+        "text": "Der Arzt и die Ärztin называют людей. Die Praxis и das Krankenhaus — места работы. Фразу im Krankenhaus удобно запомнить целиком.",
+        "rows": [
+          {
+            "de": "der Arzt",
+            "ru": "врач (мужчина)",
+            "word": "arzt",
+            "ex": {
+              "de": "Mein Bruder ist Arzt.",
+              "ru": "Мой брат — врач."
+            }
+          },
+          {
+            "de": "die Praxis",
+            "ru": "врачебный кабинет; частная практика",
+            "word": "praxis",
+            "ex": {
+              "de": "Sie arbeitet in einer Praxis.",
+              "ru": "Она работает в частной практике."
+            }
+          },
+          {
+            "de": "das Krankenhaus",
+            "ru": "больница",
+            "word": "krankenhaus",
+            "ex": {
+              "de": "Er arbeitet im Krankenhaus.",
+              "ru": "Он работает в больнице."
+            }
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Meine Schwester ist ___.",
+          "ru": "Моя сестра — врач.",
+          "options": [
+            "Ärztin",
+            "Arzt",
+            "Praxis"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tiles",
+          "answer": "Er arbeitet im Krankenhaus.",
+          "alts": ["Im Krankenhaus arbeitet er."],
+          "ru": "Он работает в больнице.",
+          "distract": [
+            "ist"
+          ]
+        },
+        {
+          "type": "tf",
+          "text": "Anna ist Ärztin. Sie arbeitet in einer Praxis. Ihr Vater arbeitet im Krankenhaus.",
+          "statement": "Anna arbeitet im Krankenhaus.",
+          "answer": false
+        }
+      ],
+      "boss": {
+        "title": "Am Telefon",
+        "intro": "Различайте профессию врача и место его работы.",
+        "turns": [
+          {
+            "type": "listenDialog",
+            "kicker": "Arzt oder Ärztin?",
+            "q": "Wer arbeitet in der Praxis?",
+            "audio": [
+              {
+                "who": "lena",
+                "de": "Arbeitet dein Bruder in der Praxis?"
+              },
+              {
+                "who": "tom",
+                "de": "Nein, meine Schwester. Mein Bruder arbeitet im Krankenhaus."
+              }
+            ],
+            "options": [
+              "Die Schwester",
+              "Der Bruder",
+              "Der Vater"
+            ],
+            "answer": 0,
+            "maxPlays": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-04-04",
+      "title": "Früh in der Bäckerei",
+      "goal": "Услышьте, кто работает в пекарне и что там делают.",
+      "newWords": [
+        "baecker",
+        "baeckerin",
+        "baeckerei",
+        "backen"
+      ],
+      "teach": {
+        "title": "Früh in der Bäckerei",
+        "text": "Der Bäcker и die Bäckerin пекут хлеб. Для места работы используйте die Bäckerei. В ответе на Wo? получается in der Bäckerei.",
+        "rows": [
+          {
+            "de": "die Bäckerin",
+            "ru": "пекарь (женщина)",
+            "word": "baeckerin",
+            "ex": {
+              "de": "Meine Mutter ist Bäckerin.",
+              "ru": "Моя мама — пекарь."
+            }
+          },
+          {
+            "de": "die Bäckerei",
+            "ru": "пекарня",
+            "word": "baeckerei",
+            "ex": {
+              "de": "Ich arbeite in einer Bäckerei.",
+              "ru": "Я работаю в пекарне."
+            }
+          },
+          {
+            "de": "backen",
+            "ru": "выпекать",
+            "word": "backen",
+            "ex": {
+              "de": "Wir backen Brot.",
+              "ru": "Мы печём хлеб."
+            }
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Meine Mutter ___ Brot.",
+          "ru": "Моя мама печёт хлеб.",
+          "options": [
+            "backt",
+            "backen",
+            "backe"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tiles",
+          "answer": "Ich arbeite in einer Bäckerei.",
+          "alts": ["In einer Bäckerei arbeite ich."],
+          "ru": "Я работаю в пекарне.",
+          "distract": [
+            "als"
+          ]
+        },
+        {
+          "type": "tf",
+          "text": "Herr Klein ist Bäcker. Heute backt er Brot für das Hotel.",
+          "statement": "Herr Klein ist Arzt.",
+          "answer": false
+        }
+      ],
+      "boss": {
+        "title": "Vor dem Laden",
+        "intro": "Услышьте, кто работает в пекарне и что там делают.",
+        "turns": [
+          {
+            "type": "reply",
+            "who": "lena",
+            "line": "Was macht ein Bäcker?",
+            "lineRu": "Что делает пекарь?",
+            "options": [
+              "Er backt Brot.",
+              "Er repariert Autos.",
+              "Er unterrichtet Deutsch."
+            ],
+            "answer": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-04-05",
+      "title": "In der Küche",
+      "goal": "Скажите, кто готовит еду в ресторане.",
+      "newWords": [
+        "koch",
+        "koechin",
+        "restaurant",
+        "kochen"
+      ],
+      "teach": {
+        "title": "In der Küche",
+        "text": "В паре der Koch — die Köchin меняется гласная: o → ö. В глаголе kochen остаётся o.",
+        "rows": [
+          {
+            "de": "die Köchin",
+            "ru": "повар (женщина)",
+            "word": "koechin",
+            "ex": {
+              "de": "Ich bin Köchin.",
+              "ru": "Я повар."
+            }
+          },
+          {
+            "de": "das Restaurant",
+            "ru": "ресторан",
+            "word": "restaurant",
+            "ex": {
+              "de": "Ich arbeite im Restaurant.",
+              "ru": "Я работаю в ресторане."
+            }
+          },
+          {
+            "de": "kochen",
+            "ru": "готовить еду",
+            "word": "kochen",
+            "ex": {
+              "de": "Heute kochen wir Suppe.",
+              "ru": "Сегодня мы готовим суп."
+            }
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Lena arbeitet als ___.",
+          "ru": "Лена работает поваром.",
+          "options": [
+            "Köchin",
+            "Küche",
+            "kochen"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tiles",
+          "answer": "Heute kochen wir Suppe.",
+          "alts": ["Wir kochen heute Suppe."],
+          "ru": "Сегодня мы готовим суп.",
+          "distract": [
+            "backen"
+          ]
+        },
+        {
+          "type": "write",
+          "ru": "Напишите одним словом профессию женщины, которая готовит еду.",
+          "accept": [
+            "Köchin"
+          ]
+        }
+      ],
+      "boss": {
+        "title": "In der Pause",
+        "intro": "Скажите, кто готовит еду в ресторане.",
+        "turns": [
+          {
+            "type": "listenDialog",
+            "kicker": "Zwei Küchen",
+            "q": "Wo arbeitet der Koch heute?",
+            "audio": [
+              {
+                "who": "woman",
+                "de": "Kochen Sie heute im Hotel?"
+              },
+              {
+                "who": "marco",
+                "de": "Nein, heute koche ich im Restaurant. Morgen bin ich im Hotel."
+              }
+            ],
+            "options": [
+              "Im Restaurant",
+              "Im Hotel",
+              "In der Bäckerei"
+            ],
+            "answer": 0,
+            "maxPlays": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-04-06",
+      "title": "In der Werkstatt",
+      "goal": "Договоритесь, к кому обратиться для ремонта машины.",
+      "newWords": [
+        "mechaniker",
+        "mechanikerin",
+        "werkstatt",
+        "reparieren"
+      ],
+      "teach": {
+        "title": "In der Werkstatt",
+        "text": "Вопрос Was machen Sie? может относиться к действию. Уточните действие глаголом: Ich repariere Autos.",
+        "rows": [
+          {
+            "de": "der Mechaniker",
+            "ru": "механик",
+            "word": "mechaniker",
+            "ex": {
+              "de": "Mein Vater ist Mechaniker.",
+              "ru": "Мой папа — механик."
+            }
+          },
+          {
+            "de": "die Werkstatt",
+            "ru": "мастерская",
+            "word": "werkstatt",
+            "ex": {
+              "de": "Die Werkstatt ist in Bonn.",
+              "ru": "Мастерская находится в Бонне."
+            }
+          },
+          {
+            "de": "reparieren",
+            "ru": "ремонтировать",
+            "word": "reparieren",
+            "ex": {
+              "de": "Wir reparieren Autos.",
+              "ru": "Мы ремонтируем машины."
+            }
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Wir ___ Autos.",
+          "ru": "Мы ремонтируем машины.",
+          "options": [
+            "reparieren",
+            "kochen",
+            "unterrichten"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tiles",
+          "answer": "Die Werkstatt ist in Bonn.",
+          "alts": ["In Bonn ist die Werkstatt."],
+          "ru": "Мастерская находится в Бонне.",
+          "distract": [
+            "der"
+          ]
+        },
+        {
+          "type": "reply",
+          "who": "tom",
+          "line": "Wer kann mein Auto reparieren?",
+          "lineRu": "Кто может починить мою машину?",
+          "options": [
+            "Meine Schwester ist Mechanikerin.",
+            "Mein Vater ist Lehrer.",
+            "Meine Mutter ist Ärztin."
+          ],
+          "answer": 0
+        }
+      ],
+      "boss": {
+        "title": "Ein Auto ist kaputt",
+        "intro": "Договоритесь, к кому обратиться для ремонта машины.",
+        "turns": [
+          {
+            "type": "listenDialog",
+            "kicker": "In der Werkstatt",
+            "q": "Was repariert Frau Roth heute?",
+            "audio": [
+              {
+                "who": "m",
+                "de": "Reparieren Sie heute Fahrräder?"
+              },
+              {
+                "who": "woman",
+                "de": "Nein, heute repariere ich Autos."
+              }
+            ],
+            "options": [
+              "Autos",
+              "Fahrräder",
+              "Computer"
+            ],
+            "answer": 0,
+            "maxPlays": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-04-07",
+      "title": "Der, die oder das?",
+      "goal": "Подберите артикли к названиям людей и мест работы.",
+      "newWords": [
+        "buero",
+        "hotel"
+      ],
+      "reviewWords": [
+        "arzt",
+        "praxis"
+      ],
+      "teach": {
+        "title": "Der, die oder das?",
+        "text": "Артикль относится к конкретному существительному. Сравните der Arzt, die Praxis, das Büro. Слово Hotel тоже употребляется с das.",
+        "rows": [
+          {
+            "de": "das Büro",
+            "ru": "офис",
+            "word": "buero",
+            "ex": {
+              "de": "Das Büro ist in Berlin.",
+              "ru": "Офис находится в Берлине."
+            }
+          },
+          {
+            "de": "das Hotel",
+            "ru": "отель",
+            "word": "hotel",
+            "ex": {
+              "de": "Das Hotel hat zehn Zimmer.",
+              "ru": "В отеле десять номеров."
+            }
+          },
+          {
+            "de": "der Arzt · die Praxis · das Büro",
+            "ru": "врач · кабинет врача · офис"
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "___ Büro ist in Berlin.",
+          "ru": "Офис находится в Берлине.",
+          "options": [
+            "Das",
+            "Der",
+            "Die"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "text": "___ Praxis ist in Bonn.",
+          "ru": "Врачебный кабинет находится в Бонне.",
+          "options": [
+            "Die",
+            "Das",
+            "Der"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "write",
+          "ru": "Напишите слово «отель» с определённым артиклем.",
+          "accept": [
+            "das Hotel"
+          ]
+        }
+      ],
+      "boss": {
+        "title": "Am Empfang",
+        "intro": "Подберите артикли к названиям людей и мест работы.",
+        "turns": [
+          {
+            "type": "gap",
+            "text": "Hier arbeitet ___ Arzt.",
+            "ru": "Здесь работает тот самый врач.",
+            "options": [
+              "der",
+              "das",
+              "die"
+            ],
+            "answer": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-04-08",
+      "title": "Ein Kollege, keine Ärztin",
+      "goal": "Представьте коллегу и исправьте ошибку в его профессии.",
+      "newWords": [
+        "kollege",
+        "kollegin"
+      ],
+      "reviewWords": [
+        "aerztin",
+        "hotel"
+      ],
+      "teach": {
+        "title": "Ein Kollege, keine Ärztin",
+        "text": "Для одного человека говорим ein Kollege или eine Kollegin. При отрицании профессии используйте kein или keine: Ich bin keine Ärztin.",
+        "rows": [
+          {
+            "de": "der Kollege",
+            "ru": "коллега (мужчина)",
+            "word": "kollege",
+            "ex": {
+              "de": "Das ist ein Kollege von mir.",
+              "ru": "Это мой коллега."
+            }
+          },
+          {
+            "de": "die Kollegin",
+            "ru": "коллега (женщина)",
+            "word": "kollegin",
+            "ex": {
+              "de": "Das ist meine Kollegin.",
+              "ru": "Это моя коллега."
+            }
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Das ist ___ Kollegin von mir.",
+          "ru": "Это моя коллега.",
+          "options": [
+            "eine",
+            "ein",
+            "einen"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "text": "Das ist ___ Hotel. Das ist ein Büro.",
+          "ru": "Это не отель, а офис.",
+          "options": [
+            "kein",
+            "keine",
+            "keinen"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tiles",
+          "answer": "Ich bin keine Ärztin.",
+          "ru": "Я не врач (говорит женщина).",
+          "distract": [
+            "kein"
+          ]
+        }
+      ],
+      "boss": {
+        "title": "Im Team",
+        "intro": "Представьте коллегу и исправьте ошибку в его профессии.",
+        "turns": [
+          {
+            "type": "reply",
+            "who": "wagner",
+            "line": "Ist Tom Ihr Kollege?",
+            "lineRu": "Том — Ваш коллега?",
+            "options": [
+              "Ja, wir arbeiten zusammen.",
+              "Ja, ich bin Ärztin.",
+              "Das Büro ist klein."
+            ],
+            "answer": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-04-09",
+      "title": "Wer arbeitet heute?",
+      "goal": "Назовите нескольких сотрудников и разберите список смены.",
+      "newWords": [
+        "verkaeufer",
+        "verkaeuferin",
+        "geschaeft"
+      ],
+      "reviewWords": [
+        "koch",
+        "arzt"
+      ],
+      "teach": {
+        "title": "Wer arbeitet heute?",
+        "text": "Во множественном числе определённый артикль всегда die. Der Verkäufer → die Verkäufer, die Verkäuferin → die Verkäuferinnen. С числительным артикль обычно опускают.",
+        "rows": [
+          {
+            "de": "der Verkäufer",
+            "ru": "продавец",
+            "word": "verkaeufer",
+            "ex": {
+              "de": "Zwei Verkäufer arbeiten hier.",
+              "ru": "Здесь работают два продавца."
+            }
+          },
+          {
+            "de": "die Verkäuferin",
+            "ru": "продавщица",
+            "word": "verkaeuferin",
+            "ex": {
+              "de": "Drei Verkäuferinnen arbeiten heute.",
+              "ru": "Сегодня работают три продавщицы."
+            }
+          },
+          {
+            "de": "das Geschäft",
+            "ru": "магазин",
+            "word": "geschaeft",
+            "ex": {
+              "de": "Das Geschäft ist klein.",
+              "ru": "Магазин маленький."
+            }
+          },
+          {
+            "de": "ein Koch · zwei Köche",
+            "ru": "один повар · два повара"
+          },
+          {
+            "de": "ein Arzt · zwei Ärzte",
+            "ru": "один врач · два врача"
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Hier arbeiten drei ___.",
+          "ru": "Здесь работают три продавщицы.",
+          "options": [
+            "Verkäuferinnen",
+            "Verkäuferin",
+            "Verkäufer"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "text": "Im Krankenhaus arbeiten zwei ___.",
+          "ru": "В больнице работают два врача-мужчины.",
+          "options": [
+            "Ärzte",
+            "Arzt",
+            "Ärztin"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tiles",
+          "answer": "Zwei Köche arbeiten heute.",
+          "alts": ["Heute arbeiten zwei Köche."],
+          "ru": "Сегодня работают два повара.",
+          "distract": [
+            "Koch"
+          ]
+        }
+      ],
+      "boss": {
+        "title": "Der Dienstplan",
+        "intro": "Назовите нескольких сотрудников и разберите список смены.",
+        "turns": [
+          {
+            "type": "listenDialog",
+            "kicker": "Im Geschäft",
+            "q": "Wie viele Verkäuferinnen arbeiten heute?",
+            "audio": [
+              {
+                "who": "tom",
+                "de": "Arbeiten heute drei Verkäuferinnen?"
+              },
+              {
+                "who": "woman",
+                "de": "Nein, nur zwei. Anna hat heute frei."
+              }
+            ],
+            "options": [
+              "Zwei",
+              "Drei",
+              "Eine"
+            ],
+            "answer": 0,
+            "maxPlays": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-04-10",
+      "title": "Wo arbeiten Sie?",
+      "goal": "Различайте место работы и работодателя.",
+      "newWords": [
+        "firma",
+        "arbeitsplatz"
+      ],
+      "reviewWords": [
+        "buero",
+        "werkstatt"
+      ],
+      "teach": {
+        "title": "Wo arbeiten Sie?",
+        "text": "Место можно назвать с in: im Büro, in der Werkstatt. Работодателя — с bei: bei der Firma Nord. Im — сокращение от in dem.",
+        "rows": [
+          {
+            "de": "die Firma",
+            "ru": "фирма, компания",
+            "word": "firma",
+            "ex": {
+              "de": "Ich arbeite bei der Firma Nord.",
+              "ru": "Я работаю в компании «Норд»."
+            }
+          },
+          {
+            "de": "der Arbeitsplatz",
+            "ru": "рабочее место",
+            "word": "arbeitsplatz",
+            "ex": {
+              "de": "Mein Arbeitsplatz ist im Büro.",
+              "ru": "Моё рабочее место в офисе."
+            }
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Ich arbeite ___ der Firma Nord.",
+          "ru": "Я работаю в компании «Норд».",
+          "options": [
+            "bei",
+            "als",
+            "aus"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "gap",
+          "text": "Mein Arbeitsplatz ist ___ Büro.",
+          "ru": "Моё рабочее место в офисе.",
+          "options": [
+            "im",
+            "als",
+            "am"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "tiles",
+          "answer": "Sie arbeitet in der Werkstatt.",
+          "alts": ["In der Werkstatt arbeitet sie."],
+          "ru": "Она работает в мастерской.",
+          "distract": [
+            "dem"
+          ]
+        }
+      ],
+      "boss": {
+        "title": "Ein neuer Arbeitsplatz",
+        "intro": "Различайте место работы и работодателя.",
+        "turns": [
+          {
+            "type": "reply",
+            "who": "lena",
+            "line": "Bei welcher Firma arbeiten Sie?",
+            "lineRu": "В какой компании Вы работаете?",
+            "options": [
+              "Bei der Firma Nord.",
+              "Ich bin Koch.",
+              "Im Krankenhaus in Bonn."
+            ],
+            "answer": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-04-11",
+      "title": "Was macht deine Schwester?",
+      "goal": "Расскажите о работе родственника и задайте уточняющий вопрос.",
+      "newWords": [],
+      "reviewWords": [
+        "schwester",
+        "bruder",
+        "koechin",
+        "mechaniker"
+      ],
+      "teach": {
+        "title": "Was macht deine Schwester?",
+        "text": "В вопросе о работе сестры используйте deine Schwester, в ответе — meine Schwester. После sie глагол arbeiten принимает форму arbeitet.",
+        "rows": [
+          {
+            "de": "Was macht deine Schwester?",
+            "ru": "Кем работает твоя сестра?"
+          },
+          {
+            "de": "Sie arbeitet als Köchin.",
+            "ru": "Она работает поваром."
+          },
+          {
+            "de": "Und wo arbeitet sie?",
+            "ru": "А где она работает?"
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "tiles",
+          "answer": "Meine Schwester ist Köchin.",
+          "ru": "Моя сестра — повар.",
+          "distract": [
+            "Mein"
+          ]
+        },
+        {
+          "type": "gap",
+          "text": "Wo ___ dein Bruder?",
+          "ru": "Где работает твой брат?",
+          "options": [
+            "arbeitet",
+            "arbeitest",
+            "arbeiten"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "listenDialog",
+          "kicker": "Zwei Geschwister",
+          "q": "Was macht der Bruder?",
+          "audio": [
+            {
+              "who": "lena",
+              "de": "Bist du Mechanikerin?"
+            },
+            {
+              "who": "woman",
+              "de": "Ja. Mein Bruder arbeitet als Koch in einem Hotel."
+            }
+          ],
+          "options": [
+            "Koch",
+            "Mechaniker",
+            "Bäcker"
+          ],
+          "answer": 0,
+          "maxPlays": 2
+        }
+      ],
+      "boss": {
+        "title": "Beim Familientreffen",
+        "intro": "Расскажите о работе родственника и задайте уточняющий вопрос.",
+        "turns": [
+          {
+            "type": "reply",
+            "who": "tom",
+            "line": "Meine Mutter ist Ärztin.",
+            "lineRu": "Моя мама — врач. Спросите, где она работает.",
+            "options": [
+              "Wo arbeitet sie?",
+              "Wie alt ist er?",
+              "Woher kommst du?"
+            ],
+            "answer": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-04-12",
+      "title": "Gespräche am Berufetag",
+      "goal": "На ярмарке профессий заполните карточку участника на слух и поддержите разговор.",
+      "newWords": [],
+      "reviewWords": [
+        "beruf",
+        "arbeitsplatz",
+        "mechanikerin",
+        "koch"
+      ],
+      "teach": {
+        "title": "Gespräche am Berufetag",
+        "text": "Во время первого прослушивания определите, кто говорит. Во время второго проверьте две детали: кем этот человек работает и где.",
+        "rows": [
+          {
+            "de": "Was bist du von Beruf?",
+            "ru": "Кто ты по профессии?"
+          },
+          {
+            "de": "Ich arbeite als Mechanikerin.",
+            "ru": "Я работаю механиком."
+          },
+          {
+            "de": "Wo arbeitest du?",
+            "ru": "Где ты работаешь?"
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "listenDialog",
+          "kicker": "An der Anmeldung",
+          "q": "Wo arbeitet Lea?",
+          "audio": [
+            {
+              "who": "tom",
+              "de": "Lea, arbeitest du im Büro?"
+            },
+            {
+              "who": "woman",
+              "de": "Nein, in der Werkstatt. Ich bin Mechanikerin."
+            }
+          ],
+          "options": [
+            "In der Werkstatt",
+            "Im Büro",
+            "In der Schule"
+          ],
+          "answer": 0,
+          "maxPlays": 2
+        },
+        {
+          "type": "tf",
+          "text": "Ben ist Koch. Seine Schwester Lea ist Mechanikerin und arbeitet in einer Werkstatt.",
+          "statement": "Lea ist Mechanikerin und Ben ist Koch.",
+          "answer": true
+        },
+        {
+          "type": "form",
+          "formTitle": "Berufetag · Anmeldung",
+          "task": "Послушайте Леа и заполните три поля её карточки. Можно переслушать.",
+          "intro": "Gästebuch · Berufetag",
+          "audio": [
+            {
+              "who": "woman",
+              "de": "Hallo, ich heiße Lea."
+            },
+            {
+              "who": "tom",
+              "de": "Was bist du von Beruf?"
+            },
+            {
+              "who": "woman",
+              "de": "Ich bin Mechanikerin. Ich arbeite in einer Werkstatt."
+            }
+          ],
+          "fields": [
+            {
+              "label": "Vorname",
+              "accept": [
+                "Lea"
+              ],
+              "format": "exact"
+            },
+            {
+              "label": "Beruf",
+              "accept": [
+                "Mechanikerin",
+                "eine Mechanikerin"
+              ],
+              "format": "exact"
+            },
+            {
+              "label": "Arbeitsort",
+              "accept": [
+                "Werkstatt",
+                "in der Werkstatt",
+                "in einer Werkstatt",
+                "eine Werkstatt",
+                "die Werkstatt"
+              ],
+              "format": "exact"
+            }
+          ]
+        }
+      ],
+      "boss": {
+        "title": "Am Berufetag",
+        "intro": "На ярмарке профессий заполните карточку участника на слух и поддержите разговор.",
+        "turns": [
+          {
+            "type": "speakCard",
+            "q": "Представьтесь от лица Леа",
+            "sub": "Вы механик, работаете в мастерской. Ваш брат Бен — повар. Скажите об этом и спросите собеседника на «ты», кем он работает.",
+            "placeholder": "Ich … Mein … / Meine …",
+            "points": [
+              {
+                "label": "Beruf?",
+                "re": "\\bich (?:bin (?:eine )?|arbeite als )mechanikerin\\b",
+                "model": "Ich bin Mechanikerin."
+              },
+              {
+                "label": "Arbeitsort?",
+                "re": "\\b(?:(?:arbeite(?: als mechanikerin)?|ich bin (?:eine )?mechanikerin|mein arbeitsplatz ist) (?:hier )?in (?:der|einer) werkstatt|in (?:der|einer) werkstatt arbeite ich)\\b",
+                "model": "Ich arbeite in einer Werkstatt."
+              },
+              {
+                "label": "Bruder?",
+                "re": "\\b(?:mein bruder(?: ben)?|ben) (?:ist (?:ein )?|arbeitet als )koch\\b",
+                "model": "Mein Bruder Ben ist Koch."
+              },
+              {
+                "label": "Frage (du)?",
+                "re": "\\b(?:was (?:bist du von beruf|machst du beruflich|ist dein beruf)|als was arbeitest du|welchen beruf hast du)\\b",
+                "model": "Was machst du beruflich?"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "story": {
+    "title": "Der Mann in Weiß",
+    "art": "berufetag",
+    "newWords": [
+      "Stand",
+      "Tür",
+      "Brötchen"
+    ],
+    "glossary": {
+      "Stand": "стенд",
+      "Tür": "дверь",
+      "Brötchen": "булочка",
+      "neben": "рядом с",
+      "Nähe": "близость; in der Nähe — поблизости"
+    },
+    "sentences": [
+      {
+        "who": "lena",
+        "de": "Heute ist Berufetag an unserer Schule.",
+        "ru": "Сегодня в нашей школе день профессий."
+      },
+      {
+        "who": "tom",
+        "de": "Am ersten Stand sehe ich einen Mann in Weiß.",
+        "ru": "У первого стенда я вижу мужчину в белом."
+      },
+      {
+        "who": "tom",
+        "de": "Sind Sie Arzt?",
+        "ru": "Вы врач?"
+      },
+      {
+        "who": "m",
+        "de": "Nein, ich bin Bäcker. Möchtest du ein Brötchen?",
+        "ru": "Нет, я пекарь. Хочешь булочку?"
+      },
+      {
+        "who": "m",
+        "de": "Meine Schwester ist Ärztin. Ihr Stand ist neben der Tür.",
+        "ru": "Моя сестра — врач. Её стенд рядом с дверью."
+      },
+      {
+        "who": "lena",
+        "de": "An der Tür spricht die Ärztin mit zwei Schülern.",
+        "ru": "У двери врач разговаривает с двумя школьниками."
+      },
+      {
+        "who": "woman",
+        "de": "Ich arbeite in einer Praxis, gleich hier in der Nähe.",
+        "ru": "Я работаю в частной практике, совсем рядом."
+      },
+      {
+        "who": "tom",
+        "de": "Danke! Jetzt weiß ich, wer hier was macht.",
+        "ru": "Спасибо! Теперь я знаю, кто здесь чем занимается."
+      }
+    ],
+    "questions": [
+      {
+        "type": "tf",
+        "text": "",
+        "statement": "Der Mann am ersten Stand ist Bäcker.",
+        "answer": true
+      },
+      {
+        "type": "tf",
+        "text": "",
+        "statement": "Die Ärztin ist die Schwester des Bäckers.",
+        "answer": true
+      },
+      {
+        "type": "tf",
+        "text": "",
+        "statement": "Die Ärztin arbeitet im Krankenhaus.",
+        "answer": false
+      }
+    ],
+    "teaser": "На следующем задании вам предстоит понять участников ярмарки на слух."
+  },
+  "test": {
+    "title": "Am Berufetag",
+    "goal": "Разберите три разговора о работе и представьтесь участникам ярмарки.",
+    "parts": [
+      {
+        "id": "hoeren",
+        "badge": "Hören · Teil 1",
+        "title": "Аудирование",
+        "max": 25,
+        "intro": "Три коротких диалога. У каждого вопроса три варианта и два прослушивания.",
+        "items": [
+          {
+            "type": "listenDialog",
+            "kicker": "Gespräch 1",
+            "q": "Was ist Frau Lang von Beruf?",
+            "audio": [
+              {
+                "who": "tom",
+                "de": "Frau Lang, sind Sie Ärztin?"
+              },
+              {
+                "who": "woman",
+                "de": "Nein, meine Schwester ist Ärztin. Ich bin Mechanikerin."
+              }
+            ],
+            "options": [
+              "Mechanikerin",
+              "Ärztin",
+              "Verkäuferin"
+            ],
+            "answer": 0,
+            "maxPlays": 2
+          },
+          {
+            "type": "listenDialog",
+            "kicker": "Gespräch 2",
+            "q": "Wo arbeitet Herr Blum jetzt?",
+            "audio": [
+              {
+                "who": "lena",
+                "de": "Arbeiten Sie noch im Hotel, Herr Blum?"
+              },
+              {
+                "who": "m",
+                "de": "Nein, jetzt arbeite ich im Krankenhaus. Dort koche ich."
+              }
+            ],
+            "options": [
+              "Im Krankenhaus",
+              "Im Hotel",
+              "In der Bäckerei"
+            ],
+            "answer": 0,
+            "maxPlays": 2
+          },
+          {
+            "type": "listenDialog",
+            "kicker": "Gespräch 3",
+            "q": "Wann kommt die Verkäuferin zum Berufetag?",
+            "audio": [
+              {
+                "who": "marco",
+                "de": "Kommen Sie um zehn Uhr?"
+              },
+              {
+                "who": "woman",
+                "de": "Da bin ich noch im Geschäft. Ich komme um elf."
+              },
+              {
+                "who": "marco",
+                "de": "Gut, dann bis elf!"
+              }
+            ],
+            "options": [
+              "Um elf Uhr",
+              "Um zehn Uhr",
+              "Um zwölf Uhr"
+            ],
+            "answer": 0,
+            "maxPlays": 2
+          }
+        ]
+      },
+      {
+        "id": "lesen",
+        "badge": "Lesen",
+        "title": "Чтение",
+        "max": 25,
+        "intro": "Прочитайте программу дня профессий и оцените утверждения.",
+        "items": [
+          {
+            "type": "tf",
+            "text": "Berufetag in der Schule · 10 Uhr: Frau Lang, Mechanikerin, zeigt ihre Werkzeuge. 11 Uhr: Herr Özdemir, Koch im Hotel Adler, spricht über seine Küche.",
+            "statement": "Frau Lang kommt um elf Uhr.",
+            "answer": false
+          },
+          {
+            "type": "tf",
+            "text": "Berufetag in der Schule · 10 Uhr: Frau Lang, Mechanikerin, zeigt ihre Werkzeuge. 11 Uhr: Herr Özdemir, Koch im Hotel Adler, spricht über seine Küche.",
+            "statement": "Herr Özdemir arbeitet in einem Hotel.",
+            "answer": true
+          }
+        ]
+      },
+      {
+        "id": "schreiben",
+        "badge": "Schreiben",
+        "title": "Письмо",
+        "max": 25,
+        "intro": "Перенесите данные из письма в пять полей.",
+        "items": [
+          {
+            "type": "form",
+            "formTitle": "Berufetag · Anmeldung",
+            "task": "Прочитайте письмо и заполните карточку участницы.",
+            "intro": "Guten Tag! Ich heiße Sara Wolf. Ich bin Köchin und arbeite im Restaurant „Sonne“ in Bonn. Ich komme gern zum Berufetag!",
+            "fields": [
+              {
+                "label": "Vorname",
+                "accept": [
+                  "Sara"
+                ],
+                "format": "exact"
+              },
+              {
+                "label": "Familienname",
+                "accept": [
+                  "Wolf"
+                ],
+                "format": "exact"
+              },
+              {
+                "label": "Beruf",
+                "accept": [
+                  "Köchin",
+                  "eine Köchin"
+                ],
+                "format": "exact"
+              },
+              {
+                "label": "Name des Restaurants",
+                "accept": [
+                  "Sonne",
+                  "Restaurant Sonne"
+                ],
+                "format": "exact"
+              },
+              {
+                "label": "Stadt",
+                "accept": [
+                  "Bonn"
+                ],
+                "format": "exact"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sprechen",
+        "badge": "Sprechen",
+        "title": "Говорение",
+        "max": 25,
+        "intro": "Проведите короткое знакомство на «Вы».",
+        "items": [
+          {
+            "type": "speakCard",
+            "q": "Познакомьтесь с участником ярмарки",
+            "sub": "Вы — Сара, повар в ресторане. Ваша сестра — врач. Назовите свою профессию, место работы и профессию сестры. В конце вежливо спросите собеседника о его работе.",
+            "placeholder": "Ich … Mein … / Meine …",
+            "points": [
+              {
+                "label": "Beruf?",
+                "re": "\\bich (?:bin (?:eine )?|arbeite als )koechin\\b",
+                "model": "Ich bin Köchin."
+              },
+              {
+                "label": "Arbeitsort?",
+                "re": "\\b(?:(?:arbeite(?: als koechin)?|ich bin (?:eine )?koechin|mein arbeitsplatz ist) (?:hier )?(?:im|in (?:einem|dem)) restaurant|(?:im|in (?:einem|dem)) restaurant arbeite ich)\\b",
+                "model": "Ich arbeite im Restaurant."
+              },
+              {
+                "label": "Schwester?",
+                "re": "\\bmeine schwester (?:ist (?:eine )?|arbeitet als )aerztin\\b",
+                "model": "Meine Schwester ist Ärztin."
+              },
+              {
+                "label": "Frage (Sie)?",
+                "re": "\\b(?:was (?:sind sie von beruf|machen sie beruflich|ist ihr beruf)|als was arbeiten sie|welchen beruf haben sie)\\b",
+                "model": "Was machen Sie beruflich?"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

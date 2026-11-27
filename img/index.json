@@ -54,6 +54,7 @@
  "scenes": [
   "album",
   "amt",
+  "berufetag",
   "bingo",
   "birthday",
   "breakfast",
@@ -118,6 +119,10 @@
   "hungry",
   "iam",
   "inside",
+  "job-baker",
+  "job-cook",
+  "job-doctor",
+  "job-mechanic",
   "language",
   "letters",
   "little",

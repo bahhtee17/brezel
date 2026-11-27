@@ -49,7 +49,11 @@ export async function collectPhrases(root, section) {
         (l.exercises || []).forEach(collectExercise);
         (l.boss?.turns || []).forEach(collectExercise);
       }
-      (topic.story?.sentences || []).forEach(s => add(s.de, s.who || 'f'));
+      for (const s of topic.story?.sentences || []) {
+        add(s.de, s.who || 'f');
+        // В истории ученик также может нажать на любое слово и послушать его отдельно.
+        for (const word of tokens(s.de)) if (/[\p{L}\p{N}]/u.test(word)) add(word);
+      }
       (topic.story?.questions || []).forEach(collectExercise);
       (topic.test?.parts || []).forEach(p => p.items.forEach(collectExercise));
     }

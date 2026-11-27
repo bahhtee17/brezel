@@ -69,7 +69,6 @@ def fit(im, size):
 
 
 def main():
-    index = {}
     made = 0
     for group_dir in sorted(p for p in RAW.iterdir() if p.is_dir()) if RAW.exists() else []:
         group = group_dir.name
@@ -77,10 +76,8 @@ def main():
             continue
         dest_dir = OUT / group
         dest_dir.mkdir(parents=True, exist_ok=True)
-        keys = []
         for src in sorted(group_dir.glob("*.png")):
             dest = dest_dir / (src.stem + ".webp")
-            keys.append(src.stem)
             if dest.exists() and dest.stat().st_mtime >= src.stat().st_mtime:
                 continue
             im = Image.open(src)
@@ -93,11 +90,15 @@ def main():
                 im.save(dest, "WEBP", quality=QUALITY, method=6)
             made += 1
             print(f"  {group}/{dest.name}  {dest.stat().st_size // 1024} KB")
-        index[group] = keys
+    # Готовые WebP входят в курс и в чистой копии, где нет локальных PNG.
+    OUT.mkdir(exist_ok=True)
+    index = {
+        folder.name: sorted(p.stem for p in folder.glob("*.webp"))
+        for folder in sorted(OUT.iterdir()) if folder.is_dir() and folder.name != "anim"
+    }
     # Анимации (mp4 из Remotion) — отдельная папка img/anim
     anim = OUT / "anim"
     index["anim"] = sorted(p.stem for p in anim.glob("*.mp4")) if anim.exists() else []
-    OUT.mkdir(exist_ok=True)
     (OUT / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
     total = sum(len(v) for v in index.values())
     print(f"converted {made}, index: {total} files -> img/index.json")
